@@ -46,6 +46,7 @@ CSS = """\
 * { box-sizing: border-box; }
 
 html {
+  min-height: 100%;
   max-width: 100%;
   overflow-x: hidden;
 }
