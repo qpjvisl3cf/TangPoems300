@@ -276,6 +276,108 @@ html.js .index-view.is-active { display: block; }
   color: var(--vermilion);
 }
 
+.site-logo {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 14px;
+}
+
+.site-logo img {
+  display: block;
+  width: 332.5px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 詩頁頁首：橫跨整個視窗，回目錄在左上角，上一首／下一首貼齊標題列兩端 */
+.poem-top {
+  position: relative;
+  padding: 24px 24px 0;
+}
+
+.poem-top + .page { padding-top: 0; }
+
+.page-index {
+  position: absolute;
+  top: 16px;
+  left: 24px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  letter-spacing: 0.1em;
+  color: var(--vermilion);
+}
+
+.poem-top .poem-head {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.poem-top .poem-head::after {
+  content: "";
+  display: block;
+  width: min(888px, 100% + 16px); /* 與下方內文欄同寬 */
+  margin: 16px 0 0 50%;
+  transform: translateX(-50%);
+  border-bottom: 1px solid var(--line);
+}
+
+/* 左右兩欄恆等寬，標題因此永遠在頁面正中央 */
+.title-row {
+  --side: 160px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) fit-content(calc(100% - 2 * var(--side))) minmax(0, 1fr);
+  align-items: center;
+}
+
+.title-row h1 {
+  grid-column: 2;
+  grid-row: 1;
+  padding-left: 0.14em; /* 抵銷末字字距，讓字面置中 */
+  line-height: 1.4;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.title-row h1.is-long { font-size: 1.6rem; }
+.title-part { display: inline-block; }
+
+.turn {
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 44px;
+  max-width: min(100%, 22em);
+  font-size: 0.96rem;
+  line-height: 1.5;
+}
+
+.turn-prev {
+  grid-column: 1;
+  justify-self: start;
+  padding-right: 16px;
+  text-align: left;
+}
+
+.turn-next {
+  grid-column: 3;
+  justify-self: end;
+  padding-left: 16px;
+  text-align: right;
+}
+
+.turn-label { white-space: nowrap; color: var(--ink-soft); }
+.turn:hover .turn-label, .turn:focus-visible .turn-label { color: inherit; }
+
+.turn-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
 .poem-head h1 {
   margin: 0;
   font-size: 2rem;
@@ -533,6 +635,15 @@ html.js .index-view.is-active { display: block; }
   .poem-list { grid-template-columns: 1fr; }
 
   .poem-head h1 { font-size: 1.65rem; }
+  .poem-top { padding: 4px 12px 0; }
+  .poem-top .poem-head::after { width: 100%; }
+  .page-index { position: static; }
+  .title-row { --side: 72px; }
+  .title-row h1.is-long { font-size: 1.15rem; text-wrap: pretty; }
+  .turn { font-size: 0.9rem; }
+  .turn-prev { padding-right: 6px; }
+  .turn-next { padding-left: 6px; }
+  .turn-title { display: none; }
   .scene { margin-bottom: 16px; }
   .scene-frame { padding: 4px; }
   .poem-scroll { min-height: 210px; padding: 14px 12px; }
@@ -577,6 +688,15 @@ def safe_id(poem_id):
     if not value or "/" in value or "\\" in value or value in (".", ".."):
         raise ValueError("Unsafe poem id: {!r}".format(value))
     return value
+
+
+def icon_head_lines(assets_href):
+    """分頁小圖與加到主畫面用的圖示；assets_href 為該頁到 assets/ 的相對路徑。"""
+    return [
+        '<link rel="icon" href="{}favicon.ico" sizes="32x32">'.format(assets_href),
+        '<link rel="icon" href="{}favicon.svg" type="image/svg+xml">'.format(assets_href),
+        '<link rel="apple-touch-icon" href="{}apple-touch-icon.png">'.format(assets_href),
+    ]
 
 
 def write_text(path, content):
@@ -1012,6 +1132,7 @@ def render_index(poems):
     ]
     head_lines.extend(meta_head_lines(title, description, SITE_URL, "website"))
     head_lines.append(json_ld_script(json_ld))
+    head_lines.extend(icon_head_lines("assets/"))
     head_lines.append('<link rel="stylesheet" href="assets/style.css">')
     head_lines.append("<script>document.documentElement.classList.add('js');</script>")
     head_html = "\n".join(head_lines)
@@ -2984,6 +3105,34 @@ def render_scene(pid, scene):
     return "\n      ".join(parts)
 
 
+LONG_TITLE = 20  # 標題達此字數時縮小字級，避免窄螢幕換成過多行
+
+
+def title_markup(title):
+    """標題末尾的「（四首之一）」包成一段，換行時不從括號中間斷開。"""
+    head, mark, tail = title.rpartition("（")
+    if head and tail.endswith("）"):
+        return '{}<span class="title-part">{}</span>'.format(esc(head), esc(mark + tail))
+    return esc(title)
+
+
+def turn_link(poem, direction):
+    """標題左右兩側的上一首／下一首；沒有該首時回傳空字串，標題仍由格線置中。"""
+    if poem is None:
+        return ""
+    name, label = {
+        "prev": ("上一首", "← 上一首"),
+        "next": ("下一首", "下一首 →"),
+    }[direction]
+    title = esc(poem["title"])
+    return (
+        '      <a class="turn turn-{d}" rel="{d}" href="{pid}.html" '
+        'aria-label="{name}：{title}" title="{title}">'
+        '<span class="turn-label">{label}</span>'
+        '<span class="turn-title">{title}</span></a>\n'
+    ).format(d=direction, pid=esc(safe_id(poem["id"])), name=name, label=label, title=title)
+
+
 def render_poem(
     poem, bio, prev_poem, next_poem, scene=None, translation=None, notes=None,
     english=None
@@ -3030,22 +3179,9 @@ def render_poem(
             '  </section>\n'
         ).format(bio=esc(bio))
 
-    nav_items = []
-    if prev_poem is not None:
-        nav_items.append(
-            '<a class="nav-prev" href="{pid}.html">← 上一首：{title}</a>'.format(
-                pid=esc(safe_id(prev_poem["id"])),
-                title=esc(prev_poem["title"]),
-            )
-        )
-    nav_items.append('<a class="nav-index" href="../index.html">回目錄</a>')
-    if next_poem is not None:
-        nav_items.append(
-            '<a class="nav-next" href="{pid}.html">下一首：{title} →</a>'.format(
-                pid=esc(safe_id(next_poem["id"])),
-                title=esc(next_poem["title"]),
-            )
-        )
+    prev_html = turn_link(prev_poem, "prev")
+    next_html = turn_link(next_poem, "next")
+    title_class = ' class="is-long"' if len(poem["title"]) >= LONG_TITLE else ""
 
     url = poem_url(poem)
     title_text = "《{}》原文、白話譯文、英譯與注釋｜{}｜{}".format(
@@ -3121,6 +3257,7 @@ def render_poem(
     }
     head_lines.append(json_ld_script(creative_work))
     head_lines.append(json_ld_script(breadcrumb))
+    head_lines.extend(icon_head_lines("../assets/"))
     head_lines.append('<link rel="stylesheet" href="../assets/style.css">')
     head_html = "\n".join(head_lines)
 
@@ -3131,26 +3268,27 @@ def render_poem(
 {head_html}
 </head>
 <body class="poem-page">
-<div class="page">
+<div class="poem-top">
+  <a class="page-index" href="../index.html">回目錄</a>
   <header class="poem-head">
-    <p class="series">唐詩三百首</p>
-    <h1>{title}</h1>
+    <a class="site-logo" href="../index.html"><img src="../assets/logo-wide.svg" width="333" height="64" alt="唐詩三百首"></a>
+    <div class="title-row">
+{prev_html}      <h1{title_class}>{title_html}</h1>
+{next_html}    </div>
     <p class="meta"><span>{author}</span><span class="dot">·</span><span>{form}</span></p>
   </header>
+</div>
+<div class="page">
 {scene_html}  <section class="poem-scroll" aria-label="詩文">
     <div class="poem-text">
 {lines}
     </div>
   </section>
-{translation_html}{english_html}{notes_html}{bio_html}  <nav class="poem-nav" aria-label="詩頁導覽">
-    {nav_items}
-  </nav>
-</div>
+{translation_html}{english_html}{notes_html}{bio_html}</div>
 </body>
 </html>
 """.format(
         head_html=head_html,
-        title=esc(poem["title"]),
         author=esc(poem["author"]),
         form=esc(poem["form"]),
         scene_html=scene_html,
@@ -3159,7 +3297,10 @@ def render_poem(
         english_html=render_english(english),
         notes_html=render_notes(notes),
         bio_html=bio_html,
-        nav_items="\n    ".join(nav_items),
+        prev_html=prev_html,
+        next_html=next_html,
+        title_class=title_class,
+        title_html=title_markup(poem["title"]),
     )
 
 
@@ -3267,12 +3408,13 @@ def render_404():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>找不到頁面｜{site_name}</title>
 <meta name="robots" content="noindex">
+{icon_links}
 <link rel="stylesheet" href="{css_href}">
 </head>
 <body class="poem-page">
 <div class="page">
   <header class="poem-head">
-    <p class="series">{site_name}</p>
+    <a class="site-logo" href="{site_path}"><img src="{site_path}assets/logo-wide.svg" width="333" height="64" alt="{site_name}"></a>
     <h1>找不到此頁</h1>
     <p class="meta">此頁不存在，或網址已經更動。</p>
   </header>
@@ -3285,6 +3427,8 @@ def render_404():
 """.format(
         site_name=esc(SITE_NAME),
         css_href=esc(css_href),
+        site_path=esc(SITE_PATH),
+        icon_links="\n".join(icon_head_lines(esc(SITE_PATH) + "assets/")),
         home=esc(SITE_URL),
     )
 

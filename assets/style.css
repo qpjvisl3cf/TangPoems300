@@ -243,6 +243,108 @@ html.js .index-view.is-active { display: block; }
   color: var(--vermilion);
 }
 
+.site-logo {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 14px;
+}
+
+.site-logo img {
+  display: block;
+  width: 332.5px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 詩頁頁首：橫跨整個視窗，回目錄在左上角，上一首／下一首貼齊標題列兩端 */
+.poem-top {
+  position: relative;
+  padding: 24px 24px 0;
+}
+
+.poem-top + .page { padding-top: 0; }
+
+.page-index {
+  position: absolute;
+  top: 16px;
+  left: 24px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  letter-spacing: 0.1em;
+  color: var(--vermilion);
+}
+
+.poem-top .poem-head {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.poem-top .poem-head::after {
+  content: "";
+  display: block;
+  width: min(888px, 100% + 16px); /* 與下方內文欄同寬 */
+  margin: 16px 0 0 50%;
+  transform: translateX(-50%);
+  border-bottom: 1px solid var(--line);
+}
+
+/* 左右兩欄恆等寬，標題因此永遠在頁面正中央 */
+.title-row {
+  --side: 160px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) fit-content(calc(100% - 2 * var(--side))) minmax(0, 1fr);
+  align-items: center;
+}
+
+.title-row h1 {
+  grid-column: 2;
+  grid-row: 1;
+  padding-left: 0.14em; /* 抵銷末字字距，讓字面置中 */
+  line-height: 1.4;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.title-row h1.is-long { font-size: 1.6rem; }
+.title-part { display: inline-block; }
+
+.turn {
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 44px;
+  max-width: min(100%, 22em);
+  font-size: 0.96rem;
+  line-height: 1.5;
+}
+
+.turn-prev {
+  grid-column: 1;
+  justify-self: start;
+  padding-right: 16px;
+  text-align: left;
+}
+
+.turn-next {
+  grid-column: 3;
+  justify-self: end;
+  padding-left: 16px;
+  text-align: right;
+}
+
+.turn-label { white-space: nowrap; color: var(--ink-soft); }
+.turn:hover .turn-label, .turn:focus-visible .turn-label { color: inherit; }
+
+.turn-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
 .poem-head h1 {
   margin: 0;
   font-size: 2rem;
@@ -500,6 +602,15 @@ html.js .index-view.is-active { display: block; }
   .poem-list { grid-template-columns: 1fr; }
 
   .poem-head h1 { font-size: 1.65rem; }
+  .poem-top { padding: 4px 12px 0; }
+  .poem-top .poem-head::after { width: 100%; }
+  .page-index { position: static; }
+  .title-row { --side: 72px; }
+  .title-row h1.is-long { font-size: 1.15rem; text-wrap: pretty; }
+  .turn { font-size: 0.9rem; }
+  .turn-prev { padding-right: 6px; }
+  .turn-next { padding-left: 6px; }
+  .turn-title { display: none; }
   .scene { margin-bottom: 16px; }
   .scene-frame { padding: 4px; }
   .poem-scroll { min-height: 210px; padding: 14px 12px; }
