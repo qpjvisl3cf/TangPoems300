@@ -20,6 +20,8 @@ DATA_FILE = ROOT / "data" / "poems.json"
 AUTHORS_FILE = ROOT / "data" / "authors.json"
 SCENES_FILE = ROOT / "data" / "scenes.json"
 TRANSLATIONS_DIR = ROOT / "data" / "translations"
+NOTES_DIR = ROOT / "data" / "notes"
+NOTES_TWO_COLUMN_MIN = 12
 
 CSS = """\
 :root {
@@ -366,6 +368,46 @@ html.js .index-view.is-active { display: block; }
 
 .translation p + p { margin-top: 0.7em; }
 
+.notes {
+  margin-top: 26px;
+  padding: 16px 20px;
+  background: rgba(255, 255, 255, 0.35);
+  border-left: 3px solid var(--vermilion);
+}
+
+.notes h2 {
+  margin: 0 0 8px;
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--vermilion);
+}
+
+.notes dl { margin: 0; }
+.notes-long dl { columns: 2; column-gap: 32px; }
+
+.note {
+  padding-bottom: 0.45em;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  break-inside: avoid;
+}
+
+.note dt, .note dd { display: inline; margin: 0; }
+.note dt { margin-right: 0.6em; }
+.note-term { font-weight: 600; color: var(--vermilion); }
+
+/* Kai fonts may lack bopomofo, so use sans faces that carry it. */
+.zhuyin {
+  margin-left: 0.45em;
+  font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", sans-serif;
+  font-size: 0.78em;
+  color: var(--ink-soft);
+  word-break: keep-all;
+}
+
 .about {
   margin-top: 36px;
   padding: 14px 2px 0;
@@ -440,6 +482,8 @@ html.js .index-view.is-active { display: block; }
   .author-bio { padding: 12px 14px; }
   .translation { padding: 12px 14px; }
   .translation p { font-size: 1rem; line-height: 1.85; }
+  .notes { padding: 12px 14px; }
+  .notes-long dl { columns: auto; }
   .poem-nav { font-size: 0.9rem; }
 }
 """
@@ -544,7 +588,7 @@ def make_description(poem, translation):
         else:
             desc = prefix + take.rstrip("，、；： ") + "…"
     if len(desc) < 80:
-        desc += "唐詩三百首線上免費閱讀，附作者簡介與體裁。"
+        desc += "唐詩三百首線上免費閱讀，附注釋、作者簡介與體裁。"
     if len(desc) > 150:
         desc = desc[:149] + "…"
     return desc
@@ -554,8 +598,8 @@ def statement_text(poems):
     author_count = len({str(poem["author"]) for poem in poems})
     return (
         "本站收錄《唐詩三百首》{} 首、{} 位作者，每首一頁，含原文、白話譯文、"
-        "作者簡介與體裁；原文據 Project Gutenberg 電子書 #52323，"
-        "並參照中文維基文庫等校改 22 處錯字；白話譯文與作者簡介由 AI 輔助撰寫，"
+        "注釋、作者簡介與體裁；原文據 Project Gutenberg 電子書 #52323，"
+        "並參照中文維基文庫等校改 22 處錯字；白話譯文、注釋與作者簡介由 AI 輔助撰寫，"
         "僅供參考；免費閱讀。"
     ).format(len(poems), author_count)
 
@@ -564,10 +608,10 @@ def statement_html(poems):
     author_count = len({str(poem["author"]) for poem in poems})
     return (
         "本站收錄《唐詩三百首》{} 首、{} 位作者，每首一頁，含原文、白話譯文、"
-        "作者簡介與體裁；原文據 "
+        "注釋、作者簡介與體裁；原文據 "
         '<a href="{}">Project Gutenberg 電子書 #52323</a>，並參照'
         '<a href="{}">中文維基文庫</a>等校改 22 處錯字；'
-        "白話譯文與作者簡介由 AI 輔助撰寫，僅供參考；免費閱讀。"
+        "白話譯文、注釋與作者簡介由 AI 輔助撰寫，僅供參考；免費閱讀。"
     ).format(len(poems), author_count, GUTENBERG_URL, WIKISOURCE_URL)
 
 
@@ -615,6 +659,104 @@ def load_translations(directory=None):
     return merged
 
 
+def clean_note(entry):
+    """Return (note dict, problem); the note is None when it must be skipped."""
+    if not isinstance(entry, dict):
+        return None, "不是物件，已略過"
+    for field in ("term", "where", "note"):
+        value = entry.get(field)
+        if not isinstance(value, str) or not value.strip():
+            return None, "缺少 {} 或不是文字，已略過".format(field)
+    if entry["where"].strip() not in ("title", "line"):
+        return None, "的 where 不是 title 或 line，已略過"
+    zhuyin = entry.get("zhuyin")
+    problem = ""
+    if zhuyin is not None and not isinstance(zhuyin, str):
+        zhuyin = None
+        problem = "的 zhuyin 不是文字，已省略注音"
+    return {
+        "term": entry["term"].strip(),
+        "zhuyin": (zhuyin or "").strip(),
+        "note": entry["note"].strip(),
+    }, problem
+
+
+def load_notes(directory=None):
+    """Merge data/notes/*.json into {poem id: [note, ...]}.
+
+    Never raises, like load_translations. part*.json files are read before
+    any other file, so they win over sample.json on duplicate ids.
+    """
+    directory = NOTES_DIR if directory is None else directory
+    merged = {}
+    try:
+        if not directory.is_dir():
+            return merged
+        files = sorted(
+            (p for p in directory.glob("*.json") if p.is_file()),
+            key=lambda p: (not p.name.startswith("part"), p.name),
+        )
+    except OSError as error:
+        warn("無法讀取注釋資料夾，略過全部注釋（{}）".format(error))
+        return merged
+
+    for path in files:
+        try:
+            with path.open("r", encoding="utf-8-sig") as handle:
+                data = json.load(handle)
+        except (OSError, ValueError, RecursionError) as error:
+            warn("注釋檔 {} 無法解析，已略過（{}）".format(path.name, error))
+            continue
+        poems = data.get("notes") if isinstance(data, dict) else None
+        if not isinstance(poems, dict):
+            warn("注釋檔 {} 格式不符（缺少 notes 物件），已略過".format(path.name))
+            continue
+        for pid, entries in poems.items():
+            if not isinstance(entries, list):
+                warn("注釋檔 {} 的 {} 不是陣列，已略過".format(path.name, pid))
+                continue
+            if pid in merged:
+                warn("注釋 {} 重複出現於 {}，沿用先讀到的版本".format(pid, path.name))
+                continue
+            notes = []
+            for number, entry in enumerate(entries, 1):
+                note, problem = clean_note(entry)
+                if problem:
+                    warn("注釋檔 {} 的 {} 第 {} 條{}".format(path.name, pid, number, problem))
+                if note is not None:
+                    notes.append(note)
+            if notes:
+                merged[pid] = notes
+    return merged
+
+
+def render_notes(notes):
+    if not notes:
+        return ""
+    items = []
+    for note in notes:
+        zhuyin = ""
+        if note["zhuyin"]:
+            zhuyin = '<span class="zhuyin">{}</span>'.format(esc(note["zhuyin"]))
+        items.append(
+            '      <div class="note"><dt><span class="note-term">{term}</span>{zhuyin}</dt>'
+            "<dd>{note}</dd></div>".format(
+                term=esc(note["term"]), zhuyin=zhuyin, note=esc(note["note"])
+            )
+        )
+    return (
+        '  <section class="{cls}">\n'
+        "    <h2>注釋</h2>\n"
+        "    <dl>\n"
+        "{items}\n"
+        "    </dl>\n"
+        "  </section>\n"
+    ).format(
+        cls="notes notes-long" if len(notes) >= NOTES_TWO_COLUMN_MIN else "notes",
+        items="\n".join(items),
+    )
+
+
 def render_index(poems):
     by_form = {}
     by_author = {}
@@ -651,10 +793,10 @@ def render_index(poems):
     author_groups = "\n    ".join(group(a, by_author[a]) for a in author_keys)
 
     author_count = len(author_keys)
-    title = "唐詩三百首｜原文、白話譯文與作者簡介"
+    title = "唐詩三百首｜原文、白話譯文、注釋與作者簡介"
     description = (
         "《唐詩三百首》免費線上閱讀：收錄 {} 首唐詩、{} 位作者，"
-        "每首一頁，附原文、白話譯文、作者簡介與體裁；"
+        "每首一頁，附原文、白話譯文、注釋、作者簡介與體裁；"
         "原文據 Project Gutenberg 電子書 #52323，並參照中文維基文庫等校改 22 處錯字。"
     ).format(len(poems), author_count)
 
@@ -2666,7 +2808,9 @@ def render_scene(pid, scene):
     return "\n      ".join(parts)
 
 
-def render_poem(poem, bio, prev_poem, next_poem, scene=None, translation=None):
+def render_poem(
+    poem, bio, prev_poem, next_poem, scene=None, translation=None, notes=None
+):
     pid = safe_id(poem["id"])
     lines = "\n".join(
         '        <p class="poem-line">{line}</p>'.format(line=esc(line))
@@ -2727,7 +2871,7 @@ def render_poem(poem, bio, prev_poem, next_poem, scene=None, translation=None):
         )
 
     url = poem_url(poem)
-    title_text = "《{}》原文與白話譯文｜{}｜{}".format(
+    title_text = "《{}》原文、白話譯文與注釋｜{}｜{}".format(
         poem["title"], poem["author"], SITE_NAME
     )
     description = make_description(poem, translation)
@@ -2808,7 +2952,7 @@ def render_poem(poem, bio, prev_poem, next_poem, scene=None, translation=None):
 {lines}
     </div>
   </section>
-{translation_html}{bio_html}  <nav class="poem-nav" aria-label="詩頁導覽">
+{translation_html}{notes_html}{bio_html}  <nav class="poem-nav" aria-label="詩頁導覽">
     {nav_items}
   </nav>
 </div>
@@ -2822,6 +2966,7 @@ def render_poem(poem, bio, prev_poem, next_poem, scene=None, translation=None):
         scene_html=scene_html,
         lines=lines,
         translation_html=translation_html,
+        notes_html=render_notes(notes),
         bio_html=bio_html,
         nav_items="\n    ".join(nav_items),
     )
@@ -2884,7 +3029,7 @@ def render_llms_txt(poems):
         "",
         "本站是《唐詩三百首》的免費靜態閱讀網站：{}".format(SITE_URL),
         "首頁提供按體裁與按作者兩種書目索引，每首詩各有獨立頁面，",
-        "收錄原文、白話譯文、作者簡介與體裁。",
+        "收錄原文、白話譯文、注釋、作者簡介與體裁。",
         "",
         "## 內容結構",
         "",
@@ -2900,7 +3045,7 @@ def render_llms_txt(poems):
         "- 原文：Project Gutenberg 電子書 #52323（{}），並參照中文維基文庫（{}）等校改 22 處錯字。".format(
             GUTENBERG_URL, WIKISOURCE_URL
         ),
-        "- 白話譯文與作者簡介：由 AI 輔助撰寫，僅供參考。",
+        "- 白話譯文、注釋與作者簡介：由 AI 輔助撰寫，僅供參考。",
         "",
         "## 聲明",
         "",
@@ -2958,7 +3103,7 @@ def render_readme(poems):
     return """\
 # 唐詩三百首
 
-《唐詩三百首》免費線上閱讀網站，收錄 {poem_count} 首詩作與 {author_count} 位作者，每首詩一頁，附原文、白話譯文、作者簡介與體裁。
+《唐詩三百首》免費線上閱讀網站，收錄 {poem_count} 首詩作與 {author_count} 位作者，每首詩一頁，附原文、白話譯文、注釋、作者簡介與體裁。
 
 ## 線上網址
 
@@ -2967,7 +3112,7 @@ def render_readme(poems):
 ## 內容
 
 - 首頁：按體裁與按作者兩種書目索引，並有「關於本站」說明。
-- 詩作頁：每首一頁，含原文、白話譯文、作者簡介與體裁，以及上一首／下一首導覽。
+- 詩作頁：每首一頁，含原文、白話譯文、注釋、作者簡介與體裁，以及上一首／下一首導覽。
 - 站點檔案：sitemap.xml、robots.txt、llms.txt、404.html。
 
 ## 重建
@@ -2980,7 +3125,7 @@ def render_readme(poems):
 
 - 原文：Project Gutenberg 電子書 #52323（{gutenberg}）
 - 校改參考：中文維基文庫（{wikisource}）
-- 白話譯文與作者簡介：由 AI 輔助撰寫，僅供參考
+- 白話譯文、注釋與作者簡介：由 AI 輔助撰寫，僅供參考
 
 ## 聲明
 
@@ -3011,6 +3156,7 @@ def main():
     else:
         scenes = {}
     translations = load_translations()
+    notes = load_notes()
 
     write_text(ROOT / "assets" / "style.css", CSS)
     write_text(ROOT / "index.html", render_index(poems))
@@ -3026,6 +3172,7 @@ def main():
             next_poem,
             scenes.get(pid),
             translations.get(pid),
+            notes.get(pid),
         )
         write_text(ROOT / "poems" / (pid + ".html"), content)
 
