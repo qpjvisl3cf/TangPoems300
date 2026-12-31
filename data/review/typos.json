@@ -1,0 +1,1536 @@
+{
+  "typos": [
+    {
+      "id": "009",
+      "title": "贈衛八處士",
+      "line": "新炊間黃梁。",
+      "wrong": "梁",
+      "right": "粱",
+      "fixed_line": "新炊間黃粱。",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%B4%88%E8%A1%9B%E5%85%AB%E8%99%95%E5%A3%AB",
+      "reason": "「黃粱」指小米（新炊飯雜以黃粱），「梁」字形音近而誤；維基文庫單篇頁與全唐詩卷216皆作「黃粱」。"
+    },
+    {
+      "id": "050",
+      "title": "聽董大彈胡笳聲兼寄語弄房給事",
+      "line": "烏珠部落家鄉遠，",
+      "wrong": "珠",
+      "right": "孫",
+      "fixed_line": "烏孫部落家鄉遠，",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%81%BD%E8%91%A3%E5%A4%A7%E5%BD%88%E8%83%A1%E7%AC%B3%E8%81%B2%E5%85%BC%E5%AF%84%E8%AA%9E%E5%BC%84%E6%88%BF%E7%B5%A6%E4%BA%8B",
+      "reason": "典出漢代公主遠嫁西域「烏孫」國（與下句「邏娑」對舉），「烏珠」為誤字；維基文庫單篇頁與全唐詩卷133皆作「烏孫」。"
+    },
+    {
+      "id": "068",
+      "title": "謁衡岳廟遂宿嶽寺題門樓",
+      "line": "紛牆丹柱動光彩，",
+      "wrong": "紛",
+      "right": "粉",
+      "fixed_line": "粉牆丹柱動光彩，",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%AC%81%E8%A1%A1%E5%B6%BD%E5%BB%9F%E9%81%82%E5%AE%BF%E5%B6%BD%E5%AF%BA%E9%A1%8C%E9%96%80%E6%A8%93",
+      "reason": "描寫廟宇白牆紅柱（「粉牆」對「丹柱」），「紛牆」形音近而誤、文義不通；維基文庫單篇頁與全唐詩卷338皆作「粉牆／粉墻」。"
+    },
+    {
+      "id": "069",
+      "title": "石鼓歌",
+      "line": "勸我識作石鼓歌。",
+      "wrong": "識",
+      "right": "試",
+      "fixed_line": "勸我試作石鼓歌。",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%9F%B3%E9%BC%93%E6%AD%8C_%28%E9%9F%93%E6%84%88%29",
+      "reason": "「識」與「試」形音相近而誤，「勸我識作」讀不通；維基文庫單篇頁與全唐詩卷340皆作「勸我試作石鼓歌」。"
+    },
+    {
+      "id": "074",
+      "title": "燕歌行",
+      "line": "玉筋應啼別離後；",
+      "wrong": "筋",
+      "right": "箸",
+      "fixed_line": "玉箸應啼別離後；",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%87%95%E6%AD%8C%E8%A1%8C_%28%E9%AB%98%E9%81%A9%29",
+      "reason": "「玉箸」（異體作「玉筯」）喻女子雙行淚水，「筋」與「筯」形近而誤、「玉筋應啼」不通；維基文庫單篇頁作「玉筯」、全唐詩卷019作「玉箸」。"
+    },
+    {
+      "id": "088",
+      "title": "哀江頭",
+      "line": "少陵野老吞生哭，",
+      "wrong": "生",
+      "right": "聲",
+      "fixed_line": "少陵野老吞聲哭，",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%93%80%E6%B1%9F%E9%A0%AD",
+      "reason": "「生」為「聲」之同音誤字，「吞生哭」文義不通；維基文庫單篇頁與全唐詩皆作「吞聲哭」。"
+    },
+    {
+      "id": "089",
+      "title": "哀王孫",
+      "line": "高帝子孫盡龍準，",
+      "wrong": "龍",
+      "right": "隆",
+      "fixed_line": "高帝子孫盡隆準，",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%93%80%E7%8E%8B%E5%AD%AB",
+      "reason": "典出《史記·高祖本紀》「隆準而龍顏」（高鼻梁），「龍準」為同音及涉下句「龍種」而誤；維基文庫單篇頁與全唐詩卷216皆作「盡隆準」。"
+    },
+    {
+      "id": "111",
+      "title": "奉濟驛重送嚴公四韻",
+      "line": "將村獨歸處，",
+      "wrong": "將",
+      "right": "江",
+      "fixed_line": "江村獨歸處，",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A5%89%E6%BF%9F%E9%A9%9B%E9%87%8D%E9%80%81%E5%9A%B4%E5%85%AC%E5%9B%9B%E9%9F%BB",
+      "reason": "「將」與「江」形音相近而誤，「將村」不通；維基文庫單篇頁與全唐詩卷227皆作「江村獨歸處」。"
+    },
+    {
+      "id": "123",
+      "title": "終南別業",
+      "line": "興來美獨往，",
+      "wrong": "美",
+      "right": "每",
+      "fixed_line": "興來每獨往，",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%B5%82%E5%8D%97%E5%88%A5%E6%A5%AD",
+      "reason": "「美」為「每」之同音誤字，「興來美獨往」語法不通；維基文庫單篇頁與全唐詩皆作「興來每獨往」。"
+    },
+    {
+      "id": "169",
+      "title": "尋陸鴻漸不遇",
+      "line": "報到山中去，",
+      "wrong": "到",
+      "right": "道",
+      "fixed_line": "報道山中去，",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%B0%8B%E9%99%B8%E9%B4%BB%E6%BC%B8%E4%B8%8D%E9%81%87",
+      "reason": "「報道」意為鄰家報告、告知（道＝說），「報到」為同音誤字、文義不通；維基文庫單篇頁與全唐詩皆作「報道山中去」。"
+    },
+    {
+      "id": "174",
+      "title": "九月登望仙臺呈劉明府",
+      "line": "且欲竟尋彭澤宰，",
+      "wrong": "竟",
+      "right": "近",
+      "fixed_line": "且欲近尋彭澤宰，",
+      "source_url": "https://zh.wikisource.org/wiki/%E4%B9%9D%E6%97%A5%E7%99%BB%E6%9C%9B%E4%BB%99%E8%87%BA%E5%91%88%E5%8A%89%E6%98%8E%E5%BA%9C%E5%AE%B9",
+      "reason": "意為尋仙不遇、姑且就近尋訪如陶潛般的劉明府，「竟」與「近」音近而誤；維基文庫單篇頁與全唐詩卷155皆作「且欲近尋彭澤宰」。"
+    },
+    {
+      "id": "175",
+      "title": "登金陵鳳凰臺",
+      "line": "三山半落青山外，",
+      "wrong": "山",
+      "right": "天",
+      "fixed_line": "三山半落青天外，",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%99%BB%E9%87%91%E9%99%B5%E9%B3%B3%E5%87%B0%E8%87%BA",
+      "reason": "句首已有「三山」，復作「青山」於律詩重字且文理不合，實為涉上「山」字而誤；維基文庫單篇頁與全唐詩皆作「三山半落青天外」。"
+    },
+    {
+      "id": "187",
+      "title": "登樓",
+      "line": "北極朝庭終不改，",
+      "wrong": "庭",
+      "right": "廷",
+      "fixed_line": "北極朝廷終不改，",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%99%BB%E6%A8%93_%28%E6%9D%9C%E7%94%AB%29",
+      "reason": "指唐室中央政權「朝廷」，「庭」為音形相近誤字；維基文庫單篇頁與全唐詩卷228皆作「北極朝廷終不改」。"
+    },
+    {
+      "id": "201",
+      "title": "春思",
+      "line": "為問天戎竇車騎，",
+      "wrong": "天",
+      "right": "元",
+      "fixed_line": "為問元戎竇車騎，",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%98%A5%E6%80%9D_%28%E7%9A%87%E7%94%AB%E5%86%89%29",
+      "reason": "「元戎」指主帥（竇憲），「天」與「元」字形極近而誤、「天戎」不通；維基文庫單篇頁與全唐詩卷250皆作「為問元戎竇車騎」。"
+    },
+    {
+      "id": "275",
+      "title": "月夜",
+      "line": "蟲聲新透綠窗沙。",
+      "wrong": "沙",
+      "right": "紗",
+      "fixed_line": "蟲聲新透綠窗紗。",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%9C%88%E5%A4%9C_%28%E5%8A%89%E6%96%B9%E5%B9%B3%29",
+      "reason": "「綠窗紗」指綠色窗紗，「沙」為同音誤字、「綠窗沙」不通；維基文庫單篇頁作「綠窗纱」、全唐詩皆作「綠窗紗」。"
+    },
+    {
+      "id": "290",
+      "title": "赤壁",
+      "line": "銅雀春深銷二喬。",
+      "wrong": "銷",
+      "right": "鎖",
+      "fixed_line": "銅雀春深鎖二喬。",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%B5%A4%E5%A3%81",
+      "reason": "「銷」與「鎖」字形相近而誤、「銷二喬」不通；維基文庫單篇頁與全唐詩卷523皆作「銅雀春深鎖二喬」。"
+    },
+    {
+      "id": "299",
+      "title": "寄令狐郎中",
+      "line": "雙鯉迢迢一紙筆。",
+      "wrong": "筆",
+      "right": "書",
+      "fixed_line": "雙鯉迢迢一紙書。",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%AF%84%E4%BB%A4%E7%8B%90%E9%83%8E%E4%B8%AD",
+      "reason": "「一紙書」指書信且押魚韻（與下句「居」叶韻），「一紙筆」不合文理且失韻；維基文庫單篇頁與全唐詩卷539皆作「雙鯉迢迢一紙書」。"
+    },
+    {
+      "id": "311",
+      "title": "雜詩",
+      "line": "盡寒食雨草萋萋，",
+      "wrong": "盡",
+      "right": "近",
+      "fixed_line": "近寒食雨草萋萋，",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%85%A8%E5%94%90%E8%A9%A9/%E5%8D%B7785",
+      "reason": "意為「臨近寒食節的細雨」（與下句「著麥苗風」對舉），「盡寒食雨」音近而誤；維基文庫全唐詩卷785作「近寒食雨草萋萋」（註：維基文庫單篇頁《雜詩 (無名氏)》本身亦沿襲作「盡寒食雨」）。"
+    }
+  ],
+  "variants": [
+    {
+      "id": "003",
+      "title": "感遇（四首之三）",
+      "line": "幽人歸獨臥，",
+      "wrong": "人",
+      "right": "林",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%84%9F%E9%81%87_%28%E5%B9%BD%E6%9E%97%E6%AD%B8%E7%8D%A8%E8%87%A5%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "003",
+      "title": "感遇（四首之三）",
+      "line": "滯慮洗孤清。",
+      "wrong": "慮",
+      "right": "虛",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%84%9F%E9%81%87_%28%E5%B9%BD%E6%9E%97%E6%AD%B8%E7%8D%A8%E8%87%A5%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "008",
+      "title": "望岳",
+      "line": "盪胸生層雲，",
+      "wrong": "層",
+      "right": "曾",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E5%B6%BD_%28%E5%B2%B1%E5%AE%97%E5%A4%AB%E5%A6%82%E4%BD%95%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "011",
+      "title": "夢李白（二首之一）",
+      "line": "魂來楓林青，",
+      "wrong": "林",
+      "right": "葉",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A4%A2%E6%9D%8E%E7%99%BD_%28%E6%AD%BB%E5%88%A5%E5%B7%B2%E5%90%9E%E8%81%B2%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "011",
+      "title": "夢李白（二首之一）",
+      "line": "魂返關山黑；",
+      "wrong": "關山（且第7-8句在前）",
+      "right": "關塞（且「君今在羅網，何以有羽翼」置於此句後）",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A4%A2%E6%9D%8E%E7%99%BD_%28%E6%AD%BB%E5%88%A5%E5%B7%B2%E5%90%9E%E8%81%B2%29",
+      "reason": "版本句次與用字差異，維基文庫單篇頁與全唐詩皆置於「魂返關塞黑」之後，兩者皆可通。"
+    },
+    {
+      "id": "014",
+      "title": "送綦毋潛落第還鄉",
+      "line": "既至金門遠，",
+      "wrong": "金",
+      "right": "君",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E7%B6%A6%E6%AF%8B%E6%BD%9B%E8%90%BD%E7%AC%AC%E9%82%84%E9%84%89",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "014",
+      "title": "送綦毋潛落第還鄉",
+      "line": "置酒長安道，",
+      "wrong": "長安道",
+      "right": "臨長道",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E7%B6%A6%E6%AF%8B%E6%BD%9B%E8%90%BD%E7%AC%AC%E9%82%84%E9%84%89",
+      "reason": "傳統異文，維基文庫單篇頁亦註「一作長安道，一作長亭送」。"
+    },
+    {
+      "id": "014",
+      "title": "送綦毋潛落第還鄉",
+      "line": "孤城當落暉。",
+      "wrong": "城",
+      "right": "村",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E7%B6%A6%E6%AF%8B%E6%BD%9B%E8%90%BD%E7%AC%AC%E9%82%84%E9%84%89",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "016",
+      "title": "渭川田家",
+      "line": "斜光照墟落，",
+      "wrong": "光",
+      "right": "陽",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%B8%AD%E5%B7%9D%E7%94%B0%E5%AE%B6",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "016",
+      "title": "渭川田家",
+      "line": "田夫荷鋤立，",
+      "wrong": "立",
+      "right": "至",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%B8%AD%E5%B7%9D%E7%94%B0%E5%AE%B6",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "017",
+      "title": "西施詠",
+      "line": "朝為越溪女，",
+      "wrong": "為",
+      "right": "乃",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%A5%BF%E6%96%BD%E8%A9%A0",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "017",
+      "title": "西施詠",
+      "line": "邀人傅脂粉，",
+      "wrong": "脂",
+      "right": "香",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%A5%BF%E6%96%BD%E8%A9%A0",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "018",
+      "title": "秋登蘭山寄張五",
+      "line": "相望始登高，",
+      "wrong": "始",
+      "right": "試",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%A7%8B%E7%99%BB%E8%98%AD%E5%B1%B1%E5%AF%84%E5%BC%B5%E4%BA%94",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "018",
+      "title": "秋登蘭山寄張五",
+      "line": "心隨雁飛滅。",
+      "wrong": "心隨雁飛滅",
+      "right": "心飛逐鳥滅",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%A7%8B%E7%99%BB%E8%98%AD%E5%B1%B1%E5%AF%84%E5%BC%B5%E4%BA%94",
+      "reason": "傳統異文，維基文庫單篇頁註「另：心飛逐鳥滅／心隨雁飛滅」。"
+    },
+    {
+      "id": "018",
+      "title": "秋登蘭山寄張五",
+      "line": "江畔洲如月。",
+      "wrong": "洲",
+      "right": "舟",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%A7%8B%E7%99%BB%E8%98%AD%E5%B1%B1%E5%AF%84%E5%BC%B5%E4%BA%94",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "019",
+      "title": "夏日南亭懷辛大",
+      "line": "散髮乘夜涼，",
+      "wrong": "夜",
+      "right": "夕",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A4%8F%E6%97%A5%E5%8D%97%E4%BA%AD%E6%87%B7%E8%BE%9B%E5%A4%A7",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "026",
+      "title": "賊退示官吏",
+      "line": "忽然遭時變，",
+      "wrong": "時",
+      "right": "世",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%B3%8A%E9%80%80%E7%A4%BA%E5%AE%98%E5%90%8F",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "028",
+      "title": "初發揚子寄元大校書",
+      "line": "今朝為此別，",
+      "wrong": "為此",
+      "right": "此爲",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%88%9D%E7%99%BC%E6%8F%9A%E5%AD%90%E5%AF%84%E5%85%83%E5%A4%A7%E6%A0%A1%E6%9B%B8",
+      "reason": "版本詞序差異，原句「今朝為此別」文意通順。"
+    },
+    {
+      "id": "033",
+      "title": "送楊氏女",
+      "line": "出行復悠悠。",
+      "wrong": "行",
+      "right": "門",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E6%A5%8A%E6%B0%8F%E5%A5%B3",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "035",
+      "title": "溪居",
+      "line": "久為簪組累，",
+      "wrong": "累",
+      "right": "束",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%BA%AA%E5%B1%85",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "036",
+      "title": "塞上曲",
+      "line": "出塞復入塞，",
+      "wrong": "復入塞",
+      "right": "入塞寒",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A1%9E%E4%B8%8B%E6%9B%B2_%28%E8%9F%AC%E9%B3%B4%E7%A9%BA%E6%A1%91%E6%9E%97%29",
+      "reason": "傳統異文，維基文庫單篇頁註「另：入塞寒／復入塞」。"
+    },
+    {
+      "id": "036",
+      "title": "塞上曲",
+      "line": "皆向沙場老。",
+      "wrong": "向沙場",
+      "right": "共塵沙",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A1%9E%E4%B8%8B%E6%9B%B2_%28%E8%9F%AC%E9%B3%B4%E7%A9%BA%E6%A1%91%E6%9E%97%29",
+      "reason": "傳統異文，維基文庫單篇頁註「另：共塵沙／向沙場」。"
+    },
+    {
+      "id": "043",
+      "title": "長干行",
+      "line": "猿鳴天上哀。",
+      "wrong": "鳴",
+      "right": "聲",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E5%B9%B2%E8%A1%8C_%28%E5%A6%BE%E9%AB%AE%E5%88%9D%E8%A6%86%E9%A1%8D%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "044",
+      "title": "烈女操",
+      "line": "妾心井中水。",
+      "wrong": "井中水",
+      "right": "古井水",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%83%88%E5%A5%B3%E6%93%8D",
+      "reason": "版本異文，兩者文意皆通。"
+    },
+    {
+      "id": "047",
+      "title": "古意",
+      "line": "黃雲隴底白雲飛，",
+      "wrong": "雲",
+      "right": "雪",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%8F%A4%E6%84%8F_%28%E6%9D%8E%E9%A0%8E%29",
+      "reason": "版本異文，諸本並見「白雲飛」與「白雪飛」，原句可通。"
+    },
+    {
+      "id": "048",
+      "title": "送陳章甫",
+      "line": "棗花未落桐葉長。",
+      "wrong": "葉",
+      "right": "陰",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E9%99%B3%E7%AB%A0%E7%94%AB",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "048",
+      "title": "送陳章甫",
+      "line": "嘶馬出門思故鄉。",
+      "wrong": "故",
+      "right": "舊",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E9%99%B3%E7%AB%A0%E7%94%AB",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "048",
+      "title": "送陳章甫",
+      "line": "津吏停舟渡不得。",
+      "wrong": "吏",
+      "right": "口",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E9%99%B3%E7%AB%A0%E7%94%AB",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "050",
+      "title": "聽董大彈胡笳聲兼寄語弄房給事",
+      "line": "川為靜其波，",
+      "wrong": "靜",
+      "right": "淨",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%81%BD%E8%91%A3%E5%A4%A7%E5%BD%88%E8%83%A1%E7%AC%B3%E8%81%B2%E5%85%BC%E5%AF%84%E8%AA%9E%E5%BC%84%E6%88%BF%E7%B5%A6%E4%BA%8B",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "052",
+      "title": "夜歸鹿門歌",
+      "line": "山寺鐘鳴晝已昏，",
+      "wrong": "鐘鳴",
+      "right": "鳴鐘",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A4%9C%E6%AD%B8%E9%B9%BF%E9%96%80%E6%AD%8C",
+      "reason": "版本詞序差異，原句「山寺鐘鳴」通順。"
+    },
+    {
+      "id": "052",
+      "title": "夜歸鹿門歌",
+      "line": "人隨沙路向江村，",
+      "wrong": "路",
+      "right": "岸",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A4%9C%E6%AD%B8%E9%B9%BF%E9%96%80%E6%AD%8C",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "054",
+      "title": "夢遊天姥吟留別",
+      "line": "雲霓明滅或可睹。",
+      "wrong": "霓",
+      "right": "霞",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A4%A2%E9%81%8A%E5%A4%A9%E5%A7%A5%E5%90%9F%E7%95%99%E5%88%A5",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "054",
+      "title": "夢遊天姥吟留別",
+      "line": "千巖萬壑路不定，",
+      "wrong": "壑",
+      "right": "轉",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A4%A2%E9%81%8A%E5%A4%A9%E5%A7%A5%E5%90%9F%E7%95%99%E5%88%A5",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "054",
+      "title": "夢遊天姥吟留別",
+      "line": "洞天石扇，",
+      "wrong": "扇",
+      "right": "扉",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A4%A2%E9%81%8A%E5%A4%A9%E5%A7%A5%E5%90%9F%E7%95%99%E5%88%A5",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "059",
+      "title": "白雪歌送武判官歸",
+      "line": "都護鐵衣冷猶著。",
+      "wrong": "猶",
+      "right": "難",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%99%BD%E9%9B%AA%E6%AD%8C%E9%80%81%E6%AD%A6%E5%88%A4%E5%AE%98%E6%AD%B8%E4%BA%AC",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "060",
+      "title": "韋諷錄事宅觀曹將軍畫馬圖",
+      "line": "迥若寒空雜煙雪；",
+      "wrong": "雜",
+      "right": "動",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%9F%8B%E8%AB%B7%E9%8C%84%E4%BA%8B%E5%AE%85%E8%A7%80%E6%9B%B9%E5%B0%87%E8%BB%8D%E7%95%AB%E9%A6%AC%E5%9C%96",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "061",
+      "title": "丹青引",
+      "line": "偶逢佳士亦寫真；",
+      "wrong": "偶",
+      "right": "必",
+      "source_url": "https://zh.wikisource.org/wiki/%E4%B8%B9%E9%9D%92%E5%BC%95%E8%B4%88%E6%9B%B9%E9%9C%B8%E5%B0%87%E8%BB%8D",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "063",
+      "title": "古柏行",
+      "line": "黛色參天二千尺。",
+      "wrong": "（第7-8句置於後）",
+      "right": "（雲來氣接兩句移前）",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%8F%A4%E6%9F%8F%E8%A1%8C",
+      "reason": "維基文庫單篇頁句次異動，全唐詩本句次與本書一致。"
+    },
+    {
+      "id": "064",
+      "title": "觀公孫大娘弟子舞劍器行",
+      "line": "罷如江海凝清光。",
+      "wrong": "清",
+      "right": "青",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%A7%80%E5%85%AC%E5%AD%AB%E5%A4%A7%E5%A8%98%E5%BC%9F%E5%AD%90%E8%88%9E%E5%8A%8D%E5%99%A8%E8%A1%8C%E4%B8%A6%E5%BA%8F",
+      "reason": "版本異文，維基文庫全唐詩本（全唐詩/卷222）與本書一致，原句可通。"
+    },
+    {
+      "id": "064",
+      "title": "觀公孫大娘弟子舞劍器行",
+      "line": "梨園子弟散如煙，",
+      "wrong": "子弟",
+      "right": "弟子",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%A7%80%E5%85%AC%E5%AD%AB%E5%A4%A7%E5%A8%98%E5%BC%9F%E5%AD%90%E8%88%9E%E5%8A%8D%E5%99%A8%E8%A1%8C%E4%B8%A6%E5%BA%8F",
+      "reason": "版本異文，全唐詩卷222亦作「梨園子弟」，與本書一致。"
+    },
+    {
+      "id": "064",
+      "title": "觀公孫大娘弟子舞劍器行",
+      "line": "金粟堆前木已拱，",
+      "wrong": "前",
+      "right": "南",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%A7%80%E5%85%AC%E5%AD%AB%E5%A4%A7%E5%A8%98%E5%BC%9F%E5%AD%90%E8%88%9E%E5%8A%8D%E5%99%A8%E8%A1%8C%E4%B8%A6%E5%BA%8F",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "067",
+      "title": "八月十五夜贈張功曹",
+      "line": "滌瑕蕩垢清朝班。",
+      "wrong": "清朝班",
+      "right": "朝清班",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%85%AB%E6%9C%88%E5%8D%81%E4%BA%94%E5%A4%9C%E8%B4%88%E5%BC%B5%E5%8A%9F%E6%9B%B9",
+      "reason": "傳統異文，維基文庫註記「朝清或作清朝」，且全唐詩卷338與本書同作「清朝班」。"
+    },
+    {
+      "id": "068",
+      "title": "謁衡岳廟遂宿嶽寺題門樓",
+      "line": "廟內老人識神意，",
+      "wrong": "內",
+      "right": "令",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%AC%81%E8%A1%A1%E5%B6%BD%E5%BB%9F%E9%81%82%E5%AE%BF%E5%B6%BD%E5%AF%BA%E9%A1%8C%E9%96%80%E6%A8%93",
+      "reason": "版本異文，維基文庫單篇頁引註「令或作內」。"
+    },
+    {
+      "id": "071",
+      "title": "長恨歌",
+      "line": "天旋地轉迴龍馭，",
+      "wrong": "地",
+      "right": "日",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E6%81%A8%E6%AD%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "071",
+      "title": "長恨歌",
+      "line": "春風桃李花開日，",
+      "wrong": "日",
+      "right": "夜",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E6%81%A8%E6%AD%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "071",
+      "title": "長恨歌",
+      "line": "西宮南內多秋草，",
+      "wrong": "內",
+      "right": "苑",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E6%81%A8%E6%AD%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "071",
+      "title": "長恨歌",
+      "line": "落葉滿階紅不掃。",
+      "wrong": "落",
+      "right": "宮",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E6%81%A8%E6%AD%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "071",
+      "title": "長恨歌",
+      "line": "梨園子弟白髮新，",
+      "wrong": "子弟",
+      "right": "弟子",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E6%81%A8%E6%AD%8C",
+      "reason": "傳統異文，「梨園子弟」與「梨園弟子」通行各本皆見。"
+    },
+    {
+      "id": "071",
+      "title": "長恨歌",
+      "line": "珠箔銀屏迤邐開。",
+      "wrong": "迤邐",
+      "right": "邐迤",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E6%81%A8%E6%AD%8C",
+      "reason": "傳統異文，維基文庫單篇頁註「另：邐迤／迤邐」。"
+    },
+    {
+      "id": "071",
+      "title": "長恨歌",
+      "line": "風吹仙袂飄飄舉，",
+      "wrong": "飄",
+      "right": "颻",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E6%81%A8%E6%AD%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "071",
+      "title": "長恨歌",
+      "line": "但教心似金鈿堅，",
+      "wrong": "教",
+      "right": "令",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E6%81%A8%E6%AD%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "072",
+      "title": "琵琶行",
+      "line": "初為霓裳後六么。",
+      "wrong": "六么",
+      "right": "綠腰",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%90%B5%E7%90%B6%E8%A1%8C",
+      "reason": "傳統異文，維基文庫單篇頁註明馬本、汪本等作「六幺」。"
+    },
+    {
+      "id": "072",
+      "title": "琵琶行",
+      "line": "幽咽泉流水下灘。",
+      "wrong": "水下灘",
+      "right": "冰下難",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%90%B5%E7%90%B6%E8%A1%8C",
+      "reason": "著名版本異文，維基文庫單篇頁註明《全唐詩》、馬本、汪本等皆作「水下灘」。"
+    },
+    {
+      "id": "072",
+      "title": "琵琶行",
+      "line": "水泉冷澀絃凝絕，",
+      "wrong": "水",
+      "right": "冰",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%90%B5%E7%90%B6%E8%A1%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "072",
+      "title": "琵琶行",
+      "line": "凝絕不通聲漸歇。",
+      "wrong": "漸",
+      "right": "暫",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%90%B5%E7%90%B6%E8%A1%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "072",
+      "title": "琵琶行",
+      "line": "曲罷曾教善才服，",
+      "wrong": "服",
+      "right": "伏",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%90%B5%E7%90%B6%E8%A1%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "072",
+      "title": "琵琶行",
+      "line": "鈿頭銀篦擊節碎，",
+      "wrong": "銀",
+      "right": "雲",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%90%B5%E7%90%B6%E8%A1%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "072",
+      "title": "琵琶行",
+      "line": "門前冷落車馬稀，",
+      "wrong": "車",
+      "right": "鞍",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%90%B5%E7%90%B6%E8%A1%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "072",
+      "title": "琵琶行",
+      "line": "住近湓城地低濕，",
+      "wrong": "城",
+      "right": "江",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%90%B5%E7%90%B6%E8%A1%8C",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "073",
+      "title": "韓碑",
+      "line": "願書萬本誦萬過，",
+      "wrong": "過",
+      "right": "遍",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%9F%93%E7%A2%91",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "073",
+      "title": "韓碑",
+      "line": "傳之七十有二代，",
+      "wrong": "二",
+      "right": "三",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%9F%93%E7%A2%91",
+      "reason": "版本異文，歷代注本於封禪「七十有二代／七十有三代」兩說並存。"
+    },
+    {
+      "id": "074",
+      "title": "燕歌行",
+      "line": "大漠窮秋塞草衰，",
+      "wrong": "衰",
+      "right": "腓",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%87%95%E6%AD%8C%E8%A1%8C_%28%E9%AB%98%E9%81%A9%29",
+      "reason": "版本異文，維基文庫全唐詩本（全唐詩/卷019）與本書一致，原句可通。"
+    },
+    {
+      "id": "074",
+      "title": "燕歌行",
+      "line": "身當恩遇常輕敵，",
+      "wrong": "常",
+      "right": "恆",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%87%95%E6%AD%8C%E8%A1%8C_%28%E9%AB%98%E9%81%A9%29",
+      "reason": "版本異文，維基文庫全唐詩本（全唐詩/卷019）與本書一致，原句可通。"
+    },
+    {
+      "id": "077",
+      "title": "老將行",
+      "line": "願得燕弓射大將，",
+      "wrong": "大",
+      "right": "天",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%B0%87%E8%A1%8C_%28%E7%8E%8B%E7%B6%AD%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "077",
+      "title": "老將行",
+      "line": "恥令越甲鳴吾君。",
+      "wrong": "吾君",
+      "right": "吳軍",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%80%81%E5%B0%87%E8%A1%8C_%28%E7%8E%8B%E7%B6%AD%29",
+      "reason": "傳統異文，維基文庫單篇頁註「另：吳軍／吾君」。"
+    },
+    {
+      "id": "078",
+      "title": "桃源行",
+      "line": "兩岸桃花夾古津。",
+      "wrong": "古",
+      "right": "去",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%A1%83%E6%BA%90%E8%A1%8C_%28%E7%8E%8B%E7%B6%AD%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "079",
+      "title": "蜀道難",
+      "line": "始與秦塞通人煙。",
+      "wrong": "始",
+      "right": "不",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%9C%80%E9%81%93%E9%9B%A3_%28%E6%9D%8E%E7%99%BD%29",
+      "reason": "版本異文，通行本多作「始與」，敦煌卷與他本作「不與／乃與」。"
+    },
+    {
+      "id": "079",
+      "title": "蜀道難",
+      "line": "黃鶴之飛尚不得，",
+      "wrong": "不得",
+      "right": "不得過",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%9C%80%E9%81%93%E9%9B%A3_%28%E6%9D%8E%E7%99%BD%29",
+      "reason": "傳統異文，維基文庫單篇頁註「一作不得」，且全唐詩卷020與本書同作「尚不得」。"
+    },
+    {
+      "id": "079",
+      "title": "蜀道難",
+      "line": "其險也如此！",
+      "wrong": "如",
+      "right": "若",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%9C%80%E9%81%93%E9%9B%A3_%28%E6%9D%8E%E7%99%BD%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "079",
+      "title": "蜀道難",
+      "line": "側身西望常咨嗟！",
+      "wrong": "常",
+      "right": "長",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%9C%80%E9%81%93%E9%9B%A3_%28%E6%9D%8E%E7%99%BD%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "081",
+      "title": "長相思（二首之二）",
+      "line": "日色已盡花含煙，",
+      "wrong": "已",
+      "right": "欲",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E7%9B%B8%E6%80%9D_%28%E6%97%A5%E8%89%B2%E6%AC%B2%E7%9B%A1%E8%8A%B1%E5%90%AB%E7%85%99%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "081",
+      "title": "長相思（二首之二）",
+      "line": "月明欲素愁不眠。",
+      "wrong": "欲",
+      "right": "如",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E7%9B%B8%E6%80%9D_%28%E6%97%A5%E8%89%B2%E6%AC%B2%E7%9B%A1%E8%8A%B1%E5%90%AB%E7%85%99%29",
+      "reason": "版本異文，維基文庫全唐詩本（全唐詩/卷025）與本書一致，原句可通。"
+    },
+    {
+      "id": "082",
+      "title": "行路難（三首之一）",
+      "line": "將登太行雪暗天。",
+      "wrong": "暗天",
+      "right": "滿山",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%A1%8C%E8%B7%AF%E9%9B%A3_%28%E9%87%91%E6%A8%BD%E6%B8%85%E9%85%92%E6%96%97%E5%8D%81%E5%8D%83%29",
+      "reason": "傳統異文，維基文庫單篇頁註「另：滿山／暗天」，且全唐詩卷025與本書同作「雪暗天」。"
+    },
+    {
+      "id": "083",
+      "title": "行路難（三首之二）",
+      "line": "昭王白骨縈蔓草，",
+      "wrong": "蔓",
+      "right": "爛",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%A1%8C%E8%B7%AF%E9%9B%A3_%28%E5%A4%A7%E9%81%93%E5%A6%82%E9%9D%92%E5%A4%A9%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "085",
+      "title": "將進酒",
+      "line": "將進酒，",
+      "wrong": "將進酒",
+      "right": "（將）進酒",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%B0%87%E9%80%B2%E9%85%92_%28%E6%9D%8E%E7%99%BD%29",
+      "reason": "維基文庫單篇頁將「將」字括注，全唐詩卷017與本書同作「將進酒」。"
+    },
+    {
+      "id": "085",
+      "title": "將進酒",
+      "line": "君莫停。",
+      "wrong": "君",
+      "right": "杯",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%B0%87%E9%80%B2%E9%85%92_%28%E6%9D%8E%E7%99%BD%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "085",
+      "title": "將進酒",
+      "line": "請君為我側耳聽：",
+      "wrong": "側",
+      "right": "傾",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%B0%87%E9%80%B2%E9%85%92_%28%E6%9D%8E%E7%99%BD%29",
+      "reason": "版本異文，維基文庫全唐詩本（全唐詩/卷017）與本書一致，原句可通。"
+    },
+    {
+      "id": "085",
+      "title": "將進酒",
+      "line": "但願長醉不願醒。",
+      "wrong": "願",
+      "right": "復",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%B0%87%E9%80%B2%E9%85%92_%28%E6%9D%8E%E7%99%BD%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "086",
+      "title": "兵車行",
+      "line": "邊亭流血成海水，",
+      "wrong": "亭",
+      "right": "庭",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%85%B5%E8%BB%8A%E8%A1%8C",
+      "reason": "版本異文，「邊亭」與「邊庭」於唐詩皆通。"
+    },
+    {
+      "id": "088",
+      "title": "哀江頭",
+      "line": "苑中景物生顏色。",
+      "wrong": "景",
+      "right": "萬",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%93%80%E6%B1%9F%E9%A0%AD",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "088",
+      "title": "哀江頭",
+      "line": "欲往城南望城北。",
+      "wrong": "望城北",
+      "right": "忘南北",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%93%80%E6%B1%9F%E9%A0%AD",
+      "reason": "傳統異文，維基文庫單篇頁註「另：忘南／望城」。"
+    },
+    {
+      "id": "093",
+      "title": "在獄詠蟬",
+      "line": "南冠客思深。",
+      "wrong": "深",
+      "right": "侵",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%9C%A8%E7%8D%84%E8%A9%A0%E8%9F%AC",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "093",
+      "title": "在獄詠蟬",
+      "line": "不堪玄鬢影，",
+      "wrong": "不",
+      "right": "那",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%9C%A8%E7%8D%84%E8%A9%A0%E8%9F%AC",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "094",
+      "title": "和晉陵陸丞相早春遊望",
+      "line": "歸思欲霑巾。",
+      "wrong": "巾",
+      "right": "襟",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%92%8C%E6%99%89%E9%99%B5%E8%B7%AF%E4%B8%9E%E6%97%A9%E6%98%A5%E9%81%8A%E6%9C%9B",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "098",
+      "title": "題破山寺後禪院",
+      "line": "惟餘鐘磬音。",
+      "wrong": "餘",
+      "right": "聞",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E7%A0%B4%E5%B1%B1%E5%AF%BA%E5%BE%8C%E7%A6%AA%E9%99%A2",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "099",
+      "title": "寄左省杜拾遺",
+      "line": "分曹限紫薇。",
+      "wrong": "薇",
+      "right": "微",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%AF%84%E5%B7%A6%E7%9C%81%E6%9D%9C%E6%8B%BE%E9%81%BA",
+      "reason": "唐代中書省稱紫微省，亦因省中植紫薇花而常通用作「紫薇」，屬版本通寫／異文。"
+    },
+    {
+      "id": "104",
+      "title": "夜泊牛渚懷古",
+      "line": "明朝挂帆去，",
+      "wrong": "去",
+      "right": "席",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A4%9C%E6%B3%8A%E7%89%9B%E6%B8%9A%E6%87%B7%E5%8F%A4",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "108",
+      "title": "至德二載甫自京金光門出，問道歸鳳翔。乾元初從左拾遺移華州掾。與親故別，因出此門。有悲往事。",
+      "line": "至今殘破膽，",
+      "wrong": "殘",
+      "right": "猶",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%87%B3%E5%BE%B7%E4%BA%8C%E8%BC%89%E7%94%AB%E8%87%AA%E4%BA%AC%E9%87%91%E5%85%89%E9%96%80%E5%87%BA_%E9%96%93%E9%81%93%E6%AD%B8%E9%B3%B3%E7%BF%94_%E4%B9%BE%E5%85%83%E5%88%9D%E5%BE%9E%E5%B7%A6%E6%8B%BE%E9%81%BA%E7%A7%BB%E8%8F%AF%E5%B7%9E%E6%8E%BE_%E8%88%87%E8%A6%AA%E6%95%85%E5%88%A5_%E5%9B%A0%E5%87%BA%E6%AD%A4%E9%96%80_%E6%9C%89%E6%82%B2%E5%BE%80%E4%BA%8B",
+      "reason": "版本異文，全唐詩卷225與本書同作「至今殘破膽」。"
+    },
+    {
+      "id": "109",
+      "title": "月夜憶舍弟",
+      "line": "秋邊一雁聲。",
+      "wrong": "秋邊",
+      "right": "邊秋",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%9C%88%E5%A4%9C%E6%86%B6%E8%88%8D%E5%BC%9F",
+      "reason": "版本詞序異文，全唐詩卷225與本書同作「秋邊一雁聲」。"
+    },
+    {
+      "id": "124",
+      "title": "臨洞庭上張丞相",
+      "line": "空有羨魚情。",
+      "wrong": "空",
+      "right": "徒",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E6%B4%9E%E5%BA%AD%E6%B9%96%E8%B4%88%E5%BC%B5%E4%B8%9E%E7%9B%B8",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "125",
+      "title": "與諸子登峴山",
+      "line": "羊公碑字在，",
+      "wrong": "字",
+      "right": "尚",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%88%87%E8%AB%B8%E5%AD%90%E7%99%BB%E5%B3%B4%E5%B1%B1",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "126",
+      "title": "宴梅道士山房",
+      "line": "仙桃正發花。",
+      "wrong": "發",
+      "right": "落",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%B8%85%E6%98%8E%E6%97%A5%E5%AE%B4%E6%A2%85%E9%81%93%E5%A3%AB%E6%88%BF",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "128",
+      "title": "過故人莊",
+      "line": "開軒面場圃，",
+      "wrong": "軒",
+      "right": "筵",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%81%8E%E6%95%85%E4%BA%BA%E8%8E%8A",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "131",
+      "title": "留別王維",
+      "line": "寂寂竟何待？",
+      "wrong": "待",
+      "right": "時",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%95%99%E5%88%A5%E7%8E%8B%E7%B6%AD_%28%E5%AD%9F%E6%B5%A9%E7%84%B6%29",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "131",
+      "title": "留別王維",
+      "line": "祗應守寂寞，",
+      "wrong": "應",
+      "right": "因",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%95%99%E5%88%A5%E7%8E%8B%E7%B6%AD_%28%E5%AD%9F%E6%B5%A9%E7%84%B6%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "133",
+      "title": "秋日登吳公臺上寺遠眺",
+      "line": "雲峰隔水深。",
+      "wrong": "隔水",
+      "right": "水隔",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%A7%8B%E6%97%A5%E7%99%BB%E5%90%B3%E5%85%AC%E8%87%BA%E4%B8%8A%E5%AF%BA%E9%81%A0%E7%9C%BA",
+      "reason": "傳統異文，維基文庫單篇頁註「另：水隔／隔水」。"
+    },
+    {
+      "id": "134",
+      "title": "送李中丞歸漢陽別業",
+      "line": "罷官無舊業，",
+      "wrong": "官",
+      "right": "歸",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E6%9D%8E%E4%B8%AD%E4%B8%9E%E6%AD%B8%E6%BC%A2%E9%99%BD%E5%88%A5%E6%A5%AD",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "134",
+      "title": "送李中丞歸漢陽別業",
+      "line": "日暮欲何之？",
+      "wrong": "欲",
+      "right": "復",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E6%9D%8E%E4%B8%AD%E4%B8%9E%E6%AD%B8%E6%BC%A2%E9%99%BD%E5%88%A5%E6%A5%AD",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "136",
+      "title": "尋南溪常道士",
+      "line": "莓苔見屐痕。",
+      "wrong": "屐",
+      "right": "履",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%B0%8B%E5%8D%97%E6%BA%AA%E5%B8%B8%E9%81%93%E5%A3%AB",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "137",
+      "title": "新年作",
+      "line": "已似長沙傅，",
+      "wrong": "似",
+      "right": "是",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%96%B0%E5%B9%B4%E4%BD%9C_%28%E5%8A%89%E9%95%B7%E5%8D%BF%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "138",
+      "title": "送僧歸日本",
+      "line": "水月通禪寂，",
+      "wrong": "寂",
+      "right": "觀",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E5%83%A7%E6%AD%B8%E6%97%A5%E6%9C%AC",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "140",
+      "title": "淮上喜會梁川故人",
+      "line": "何因不歸去？",
+      "wrong": "不",
+      "right": "北",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%B7%AE%E4%B8%8A%E5%96%9C%E6%9C%83%E6%A2%81%E5%B7%9D%E6%95%85%E4%BA%BA",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "145",
+      "title": "送李端",
+      "line": "掩泣空相向，",
+      "wrong": "泣",
+      "right": "淚",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E6%9D%8E%E7%AB%AF_%28%E7%9B%A7%E7%B6%B8%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "145",
+      "title": "送李端",
+      "line": "風塵何所期？",
+      "wrong": "所",
+      "right": "處",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E6%9D%8E%E7%AB%AF_%28%E7%9B%A7%E7%B6%B8%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "148",
+      "title": "喜外弟盧綸見宿",
+      "line": "況是霍家親。",
+      "wrong": "霍",
+      "right": "蔡",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%96%9C%E5%A4%96%E5%BC%9F%E7%9B%A7%E7%B6%B8%E8%A6%8B%E5%AE%BF",
+      "reason": "版本異文，通行各本並見「霍家親」與「蔡家親」。"
+    },
+    {
+      "id": "151",
+      "title": "沒蕃故人",
+      "line": "前年戍月支，",
+      "wrong": "戍",
+      "right": "伐",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%B2%92%E8%95%83%E6%95%85%E4%BA%BA",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "151",
+      "title": "沒蕃故人",
+      "line": "城下沒全師。",
+      "wrong": "下",
+      "right": "上",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%B2%92%E8%95%83%E6%95%85%E4%BA%BA",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "153",
+      "title": "旅宿",
+      "line": "滄江好煙月，",
+      "wrong": "滄",
+      "right": "湘",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%97%85%E5%AE%BF_%28%E6%9D%9C%E7%89%A7%29",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "154",
+      "title": "秋日赴闕題潼關驛樓",
+      "line": "樹色隨關迥，",
+      "wrong": "關",
+      "right": "山",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%A7%8B%E6%97%A5%E8%B5%B4%E9%97%95%E9%A1%8C%E6%BD%BC%E9%97%9C%E9%A9%9B%E6%A8%93",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "155",
+      "title": "早秋",
+      "line": "早雁拂銀河。",
+      "wrong": "銀",
+      "right": "金",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%97%A9%E7%A7%8B",
+      "reason": "版本異文，維基文庫全唐詩本（全唐詩/卷528）與本書一致，原句可通。"
+    },
+    {
+      "id": "155",
+      "title": "早秋",
+      "line": "自覺老煙波。",
+      "wrong": "老煙波",
+      "right": "洞庭波",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%97%A9%E7%A7%8B",
+      "reason": "版本異文，全唐詩卷528與本書同作「自覺老煙波」。"
+    },
+    {
+      "id": "165",
+      "title": "除夜有懷",
+      "line": "孤獨異鄉人。",
+      "wrong": "人",
+      "right": "春",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%99%A4%E5%A4%9C%E6%9C%89%E6%87%B7_%28%E5%B4%94%E5%A1%97%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "169",
+      "title": "尋陸鴻漸不遇",
+      "line": "歸來每日斜。",
+      "wrong": "來",
+      "right": "時",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%B0%8B%E9%99%B8%E9%B4%BB%E6%BC%B8%E4%B8%8D%E9%81%87",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "172",
+      "title": "望薊門",
+      "line": "燕臺一去客心驚，",
+      "wrong": "去",
+      "right": "望",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E8%96%8A%E9%96%80",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "172",
+      "title": "望薊門",
+      "line": "沙場烽火侵胡月，",
+      "wrong": "侵",
+      "right": "連",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%9C%9B%E8%96%8A%E9%96%80",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "173",
+      "title": "送魏萬之京",
+      "line": "朝聞遊子唱驪歌，",
+      "wrong": "驪",
+      "right": "離",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E9%AD%8F%E8%90%AC%E4%B9%8B%E4%BA%AC",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "176",
+      "title": "送李少府貶峽中王少府貶長沙",
+      "line": "青楓江上秋帆遠，",
+      "wrong": "帆",
+      "right": "天",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E6%9D%8E%E5%B0%91%E5%BA%9C%E8%B2%B6%E5%B3%BD%E4%B8%AD%E7%8E%8B%E5%B0%91%E5%BA%9C%E8%B2%B6%E9%95%B7%E6%B2%99",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "184",
+      "title": "野望",
+      "line": "西山白雪三城戍，",
+      "wrong": "城",
+      "right": "奇",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%87%8E%E6%9C%9B_%28%E8%A5%BF%E5%B1%B1%E7%99%BD%E9%9B%AA%E4%B8%89%E5%A5%87%E6%88%8D%29",
+      "reason": "著名版本異文，杜甫詩各本並見「三城戍」與「三奇戍」。"
+    },
+    {
+      "id": "188",
+      "title": "宿府",
+      "line": "關塞蕭條行路難。",
+      "wrong": "路",
+      "right": "陸",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%AE%BF%E5%BA%9C",
+      "reason": "全唐詩與通行本皆作「行路難」，本書正確，係維基文庫單篇頁誤植作「行陸難」。"
+    },
+    {
+      "id": "192",
+      "title": "詠懷古跡（五首之三）",
+      "line": "環珮空歸月下魂。",
+      "wrong": "下",
+      "right": "夜",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%A9%A0%E6%87%B7%E5%8F%A4%E8%B7%A1%E4%BA%94%E9%A6%96%E4%B9%8B%E4%B8%89",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "193",
+      "title": "詠懷古跡（五首之四）",
+      "line": "蜀主征吳幸三峽，",
+      "wrong": "征",
+      "right": "窺",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%A9%A0%E6%87%B7%E5%8F%A4%E8%B7%A1%E4%BA%94%E9%A6%96%E4%B9%8B%E5%9B%9B",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "195",
+      "title": "江州重別薛六柳八二員外",
+      "line": "今日龍鐘人共老，",
+      "wrong": "老",
+      "right": "棄",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%B1%9F%E5%B7%9E%E9%87%8D%E5%88%A5%E8%96%9B%E5%85%AD%E6%9F%B3%E5%85%AB%E4%BA%8C%E5%93%A1%E5%A4%96",
+      "reason": "版本異文，「人共老」與「人共棄」皆通。"
+    },
+    {
+      "id": "197",
+      "title": "自夏口至鸚鵡洲夕望岳陽寄元中丞",
+      "line": "獨戍臨江夜泊船。",
+      "wrong": "戍",
+      "right": "樹",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%87%AA%E5%A4%8F%E5%8F%A3%E8%87%B3%E9%B8%9A%E9%B5%A1%E6%B4%B2%E6%9C%9B%E5%B2%B3%E9%99%BD%E5%AF%84%E5%85%83%E4%B8%AD%E4%B8%9E",
+      "reason": "版本異文，古本並見「獨戍臨江」與「獨樹臨江」，皆可通。"
+    },
+    {
+      "id": "198",
+      "title": "贈闕下裴舍人",
+      "line": "二月黃鸝飛上林，",
+      "wrong": "鸝",
+      "right": "鶯",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%B4%88%E9%97%95%E4%B8%8B%E8%A3%B4%E8%88%8D%E4%BA%BA",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "198",
+      "title": "贈闕下裴舍人",
+      "line": "霄漢長懷捧日心。",
+      "wrong": "心",
+      "right": "新",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%B4%88%E9%97%95%E4%B8%8B%E8%A3%B4%E8%88%8D%E4%BA%BA",
+      "reason": "通行本皆作「捧日心」，本書正確，係維基文庫單篇頁誤植作「捧日新」。"
+    },
+    {
+      "id": "199",
+      "title": "寄李儋元錫",
+      "line": "今日花開又一年。",
+      "wrong": "又",
+      "right": "已",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%AF%84%E6%9D%8E%E5%84%8B%E5%85%83%E9%8C%AB",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "201",
+      "title": "春思",
+      "line": "家住層城鄰漢苑，",
+      "wrong": "層",
+      "right": "秦",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%98%A5%E6%80%9D_%28%E7%9A%87%E7%94%AB%E5%86%89%29",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "202",
+      "title": "晚次鄂州",
+      "line": "三湘愁鬢逢秋色，",
+      "wrong": "愁",
+      "right": "衰",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%99%9A%E6%AC%A1%E9%84%82%E5%B7%9E",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "204",
+      "title": "西塞山懷古",
+      "line": "從今四海為家日，",
+      "wrong": "從今",
+      "right": "今逢",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%A5%BF%E5%A1%9E%E5%B1%B1%E6%87%B7%E5%8F%A4",
+      "reason": "版本異文，兩者文意皆通。"
+    },
+    {
+      "id": "205",
+      "title": "遣悲懷（三首之一）",
+      "line": "自嫁黔婁百事乖。",
+      "wrong": "自嫁",
+      "right": "嫁與",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%81%A3%E6%82%B2%E6%87%B7%E4%B9%8B%E4%B8%80",
+      "reason": "傳統異文，維基文庫單篇頁註「另：嫁與／自嫁」。"
+    },
+    {
+      "id": "206",
+      "title": "遣悲懷（三首之二）",
+      "line": "昔日戲言身後事，",
+      "wrong": "事",
+      "right": "意",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%81%A3%E6%82%B2%E6%87%B7%E4%B9%8B%E4%BA%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "206",
+      "title": "遣悲懷（三首之二）",
+      "line": "今朝都到眼前來。",
+      "wrong": "都",
+      "right": "皆",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%81%A3%E6%82%B2%E6%87%B7%E4%B9%8B%E4%BA%8C",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "208",
+      "title": "自河南經亂，關內阻饑，兄弟離散，各在一處。因望月有感，聊書所懷，寄上浮梁大兄，於潛七兄，烏江十五兄，兼示符離及下邽弟妹。",
+      "line": "時難年荒世業空，",
+      "wrong": "荒",
+      "right": "飢",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%87%AA%E6%B2%B3%E5%8D%97%E7%B6%93%E4%BA%82%E9%97%9C%E5%85%A7%E9%98%BB%E9%A3%A2%E5%85%84%E5%BC%9F%E9%9B%A2%E6%95%A3%E5%90%84%E5%9C%A8%E4%B8%80%E8%99%95%E5%9B%A0%E6%9C%9B%E6%9C%88%E6%9C%89%E6%84%9F%E8%81%8A%E6%9B%B8%E6%89%80%E6%87%B7%E5%AF%84%E4%B8%8A%E6%B5%AE%E6%A2%81%E5%A4%A7%E5%85%84%E6%96%BC%E6%BD%9B%E4%B8%83%E5%85%84%E7%83%8F%E6%B1%9F%E5%8D%81%E4%BA%94%E5%85%84%E5%85%BC%E7%A4%BA%E7%AC%A6%E9%9B%A2%E5%8F%8A%E4%B8%8B%E9%82%BD%E5%BC%9F%E5%A6%B9",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "215",
+      "title": "無題",
+      "line": "蓬萊此去無多路，",
+      "wrong": "萊",
+      "right": "山",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%84%A1%E9%A1%8C_%28%E7%9B%B8%E8%A6%8B%E6%99%82%E9%9B%A3%E5%88%A5%E4%BA%A6%E9%9B%A3%29",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "217",
+      "title": "無題（二首之一）",
+      "line": "何處西南任好風？",
+      "wrong": "任",
+      "right": "待",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%84%A1%E9%A1%8C_%28%E9%B3%B3%E5%B0%BE%E9%A6%99%E7%BE%85%E8%96%84%E5%B9%BE%E9%87%8D%29",
+      "reason": "版本異文，維基文庫全唐詩本（全唐詩/卷540）與本書一致，原句可通。"
+    },
+    {
+      "id": "222",
+      "title": "貧女",
+      "line": "敢將十指誇鍼巧，",
+      "wrong": "鍼",
+      "right": "偏",
+      "source_url": "https://zh.wikisource.org/wiki/%E8%B2%A7%E5%A5%B3%28%E7%A7%A6%E9%9F%9C%E7%8E%89%29",
+      "reason": "版本異文，《唐詩三百首》通行本多作「誇針巧／誇鍼巧」，他本作「誇偏巧／誇纖巧」。"
+    },
+    {
+      "id": "223",
+      "title": "獨不見",
+      "line": "盧家少婦鬱金香，",
+      "wrong": "香",
+      "right": "堂",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%8D%A8%E4%B8%8D%E8%A6%8B_%28%E6%B2%88%E4%BD%BA%E6%9C%9F%29",
+      "reason": "著名版本異文，明李攀龍《唐詩選》即註「堂一作香」，化用梁武帝「鬱金蘇合香」典故。"
+    },
+    {
+      "id": "234",
+      "title": "怨情",
+      "line": "深坐蹙蛾眉；",
+      "wrong": "蹙",
+      "right": "顰",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%80%A8%E6%83%85_%28%E7%BE%8E%E4%BA%BA%E6%8D%B2%E7%8F%A0%E7%B0%BE%29",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "237",
+      "title": "送靈澈",
+      "line": "荷笠帶斜陽，",
+      "wrong": "斜",
+      "right": "夕",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%80%81%E9%9D%88%E6%BE%88%E4%B8%8A%E4%BA%BA",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "250",
+      "title": "渡漢江",
+      "line": "經冬復立春。",
+      "wrong": "立",
+      "right": "歷",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%B8%A1%E6%BC%A2%E6%B1%9F_%28%E6%9D%8E%E9%A0%BB%29",
+      "reason": "版本異文，流傳本並見「經冬復立春」與「經冬復歷春」，皆可讀通。"
+    },
+    {
+      "id": "254",
+      "title": "長干行（二首之二）",
+      "line": "生小不相識。",
+      "wrong": "生",
+      "right": "自",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E5%B9%B2%E6%9B%B2_%28%E5%AE%B6%E8%87%A8%E4%B9%9D%E6%B1%9F%E6%B0%B4%29",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "265",
+      "title": "閨怨",
+      "line": "閨中少婦不知愁，",
+      "wrong": "知",
+      "right": "曾",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%96%A8%E6%80%A8_%28%E7%8E%8B%E6%98%8C%E9%BD%A1%29",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "268",
+      "title": "送孟浩然之廣陵",
+      "line": "孤帆遠影碧空盡，",
+      "wrong": "空",
+      "right": "山",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%BB%83%E9%B6%B4%E6%A8%93%E9%80%81%E5%AD%9F%E6%B5%A9%E7%84%B6%E4%B9%8B%E5%BB%A3%E9%99%B5",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "269",
+      "title": "下江陵",
+      "line": "兩岸猿聲啼不住，",
+      "wrong": "住",
+      "right": "盡",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%97%A9%E7%99%BC%E7%99%BD%E5%B8%9D%E5%9F%8E",
+      "reason": "傳統版本異文，維基文庫單篇頁亦併錄異文，原句文意通順。"
+    },
+    {
+      "id": "278",
+      "title": "宮詞",
+      "line": "水晶簾捲近秋河。",
+      "wrong": "秋",
+      "right": "銀",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%AE%AE%E8%A9%9E_%28%E7%8E%89%E6%A8%93%E5%A4%A9%E5%8D%8A%E8%B5%B7%E7%AC%99%E6%AD%8C%29",
+      "reason": "傳統異文，維基文庫單篇頁註「另：銀／秋」（捲／卷為異體）。"
+    },
+    {
+      "id": "279",
+      "title": "夜上受降城聞笛",
+      "line": "受降城外月如霜。",
+      "wrong": "外",
+      "right": "下",
+      "source_url": "https://zh.wikisource.org/wiki/%E5%A4%9C%E4%B8%8A%E5%8F%97%E9%99%8D%E5%9F%8E%E8%81%9E%E7%AC%9B",
+      "reason": "版本異文，維基文庫全唐詩本（全唐詩/卷027）與本書一致，原句可通。"
+    },
+    {
+      "id": "286",
+      "title": "題金陵渡",
+      "line": "兩三星火是瓜州。",
+      "wrong": "州",
+      "right": "洲",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%A1%8C%E9%87%91%E9%99%B5%E6%B8%A1",
+      "reason": "版本異文，全唐詩本與本書同作「瓜州」，維基文庫單篇頁作「瓜洲」。"
+    },
+    {
+      "id": "294",
+      "title": "秋夕",
+      "line": "坐看牽牛織女星。",
+      "wrong": "坐",
+      "right": "臥",
+      "source_url": "https://zh.wikisource.org/wiki/%E7%A7%8B%E5%A4%95_%28%E6%9D%9C%E7%89%A7%29",
+      "reason": "版本異文，維基文庫全唐詩本（全唐詩/卷524）與本書一致，原句可通。"
+    },
+    {
+      "id": "314",
+      "title": "長信怨",
+      "line": "且將團扇共徘徊。",
+      "wrong": "且",
+      "right": "暫",
+      "source_url": "https://zh.wikisource.org/wiki/%E9%95%B7%E4%BF%A1%E6%80%A8_%28%E7%8E%8B%E6%98%8C%E9%BD%A1%29",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    },
+    {
+      "id": "318",
+      "title": "清平調（三首之三）",
+      "line": "常得君王帶笑看。",
+      "wrong": "常",
+      "right": "長",
+      "source_url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%B9%B3%E8%AA%BF_%28%E5%90%8D%E8%8A%B1%E5%82%BE%E5%9C%8B%E5%85%A9%E7%9B%B8%E6%AD%A1%29",
+      "reason": "版本異文，原句文意通順，不建議改動。"
+    }
+  ]
+}
