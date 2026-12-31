@@ -89,7 +89,7 @@ def apply_corrections(poems, anomalies):
     """Apply the documented single-character corrections after parsing.
 
     Each entry replaces exactly one character in an exact matching verse line
-    (or in the poem title, when the entry has "field": "title"):
+    (or in the poem title / author, when "field" is "title" / "author"):
     either the single '□' of a missing character, or one confirmed typo.
     All other characters in the source text are left untouched.
     """
@@ -114,10 +114,10 @@ def apply_corrections(poems, anomalies):
         if poem is None:
             raise ValueError("Unknown poem id in corrections: {}".format(pid))
         field = entry.get("field", "lines")
-        if field == "title":
-            if poem["title"] != original:
-                raise ValueError("Title does not match in {:03d}".format(int(pid)))
-            poem["title"] = corrected
+        if field in ("title", "author"):
+            if poem[field] != original:
+                raise ValueError("Field {} does not match in {:03d}".format(field, int(pid)))
+            poem[field] = corrected
             corrected_ids.add(pid)
             continue
         if field != "lines":

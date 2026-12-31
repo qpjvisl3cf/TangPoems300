@@ -1,6 +1,6 @@
 # 唐詩三百首
 
-> 本站收錄《唐詩三百首》320 首、77 位作者，每首一頁，含原文、白話譯文、作者簡介與體裁；原文據 Project Gutenberg 電子書 #52323，並依中文維基文庫校改 20 處錯字；白話譯文與作者簡介由 AI 輔助撰寫，僅供參考；免費閱讀。
+> 本站收錄《唐詩三百首》320 首、77 位作者，每首一頁，含原文、白話譯文、作者簡介與體裁；原文據 Project Gutenberg 電子書 #52323，並參照中文維基文庫等校改 22 處錯字；白話譯文與作者簡介由 AI 輔助撰寫，僅供參考；免費閱讀。
 
 ## 網站簡介
 
@@ -17,12 +17,12 @@
 
 ## 資料來源
 
-- 原文：Project Gutenberg 電子書 #52323（https://www.gutenberg.org/ebooks/52323），並依中文維基文庫（https://zh.wikisource.org/wiki/唐詩三百首）校改 20 處錯字。
+- 原文：Project Gutenberg 電子書 #52323（https://www.gutenberg.org/ebooks/52323），並參照中文維基文庫（https://zh.wikisource.org/wiki/唐詩三百首）等校改 22 處錯字。
 - 白話譯文與作者簡介：由 AI 輔助撰寫，僅供參考。
 
 ## 聲明
 
-本站收錄《唐詩三百首》320 首、77 位作者，每首一頁，含原文、白話譯文、作者簡介與體裁；原文據 Project Gutenberg 電子書 #52323，並依中文維基文庫校改 20 處錯字；白話譯文與作者簡介由 AI 輔助撰寫，僅供參考；免費閱讀。
+本站收錄《唐詩三百首》320 首、77 位作者，每首一頁，含原文、白話譯文、作者簡介與體裁；原文據 Project Gutenberg 電子書 #52323，並參照中文維基文庫等校改 22 處錯字；白話譯文與作者簡介由 AI 輔助撰寫，僅供參考；免費閱讀。
 
 ## 詩作一覽（依體裁）
 
@@ -196,7 +196,7 @@
 - [淮上喜會梁川故人](https://qpjvisl3cf.github.io/TangPoems300/poems/140.html) — 韋應物
 - [賦得暮雨送李曹](https://qpjvisl3cf.github.io/TangPoems300/poems/141.html) — 韋應物
 - [酬程近即事見贈](https://qpjvisl3cf.github.io/TangPoems300/poems/142.html) — 韓翃
-- [闕題](https://qpjvisl3cf.github.io/TangPoems300/poems/143.html) — 劉春虛
+- [闕題](https://qpjvisl3cf.github.io/TangPoems300/poems/143.html) — 劉眘虛
 - [江鄉故人偶集客舍](https://qpjvisl3cf.github.io/TangPoems300/poems/144.html) — 戴叔倫
 - [送李端](https://qpjvisl3cf.github.io/TangPoems300/poems/145.html) — 盧綸
 - [喜見外弟又言別](https://qpjvisl3cf.github.io/TangPoems300/poems/146.html) — 李益
@@ -275,7 +275,7 @@
 - [春雨](https://qpjvisl3cf.github.io/TangPoems300/poems/216.html) — 李商隱
 - [無題（二首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/217.html) — 李商隱
 - [無題（二首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/218.html) — 李商隱
-- [利洲南渡](https://qpjvisl3cf.github.io/TangPoems300/poems/219.html) — 溫庭筠
+- [利州南渡](https://qpjvisl3cf.github.io/TangPoems300/poems/219.html) — 溫庭筠
 - [蘇武廟](https://qpjvisl3cf.github.io/TangPoems300/poems/220.html) — 溫庭筠
 - [宮詞](https://qpjvisl3cf.github.io/TangPoems300/poems/221.html) — 薛逢
 - [貧女](https://qpjvisl3cf.github.io/TangPoems300/poems/222.html) — 秦韜玉

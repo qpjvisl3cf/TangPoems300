@@ -555,7 +555,7 @@ def statement_text(poems):
     return (
         "本站收錄《唐詩三百首》{} 首、{} 位作者，每首一頁，含原文、白話譯文、"
         "作者簡介與體裁；原文據 Project Gutenberg 電子書 #52323，"
-        "並依中文維基文庫校改 20 處錯字；白話譯文與作者簡介由 AI 輔助撰寫，"
+        "並參照中文維基文庫等校改 22 處錯字；白話譯文與作者簡介由 AI 輔助撰寫，"
         "僅供參考；免費閱讀。"
     ).format(len(poems), author_count)
 
@@ -565,8 +565,8 @@ def statement_html(poems):
     return (
         "本站收錄《唐詩三百首》{} 首、{} 位作者，每首一頁，含原文、白話譯文、"
         "作者簡介與體裁；原文據 "
-        '<a href="{}">Project Gutenberg 電子書 #52323</a>，並依'
-        '<a href="{}">中文維基文庫</a>校改 20 處錯字；'
+        '<a href="{}">Project Gutenberg 電子書 #52323</a>，並參照'
+        '<a href="{}">中文維基文庫</a>等校改 22 處錯字；'
         "白話譯文與作者簡介由 AI 輔助撰寫，僅供參考；免費閱讀。"
     ).format(len(poems), author_count, GUTENBERG_URL, WIKISOURCE_URL)
 
@@ -655,7 +655,7 @@ def render_index(poems):
     description = (
         "《唐詩三百首》免費線上閱讀：收錄 {} 首唐詩、{} 位作者，"
         "每首一頁，附原文、白話譯文、作者簡介與體裁；"
-        "原文據 Project Gutenberg 電子書 #52323，並依中文維基文庫校改 20 處錯字。"
+        "原文據 Project Gutenberg 電子書 #52323，並參照中文維基文庫等校改 22 處錯字。"
     ).format(len(poems), author_count)
 
     item_list = {
@@ -2897,7 +2897,7 @@ def render_llms_txt(poems):
         "",
         "## 資料來源",
         "",
-        "- 原文：Project Gutenberg 電子書 #52323（{}），並依中文維基文庫（{}）校改 20 處錯字。".format(
+        "- 原文：Project Gutenberg 電子書 #52323（{}），並參照中文維基文庫（{}）等校改 22 處錯字。".format(
             GUTENBERG_URL, WIKISOURCE_URL
         ),
         "- 白話譯文與作者簡介：由 AI 輔助撰寫，僅供參考。",
