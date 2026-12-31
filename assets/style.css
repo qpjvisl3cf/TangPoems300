@@ -342,6 +342,50 @@ html.js .index-view.is-active { display: block; }
 
 .translation p + p { margin-top: 0.7em; }
 
+.english {
+  margin-top: 26px;
+  padding: 16px 20px;
+  background: rgba(255, 255, 255, 0.35);
+  border-left: 3px solid var(--vermilion);
+}
+
+.english h2 {
+  margin: 0 0 8px;
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--vermilion);
+}
+
+.english-text {
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.english-text p { margin: 0; }
+.english-title { font-size: 1.1rem; font-weight: 600; line-height: 1.5; }
+.english-text .english-author {
+  margin: 2px 0 12px;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+/* Hanging indent: wrapped parts of a long line start further in. */
+.english-line {
+  padding-left: 1.6em;
+  text-indent: -1.6em;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.english-stanza + .english-stanza { margin-top: 0.9em; }
+
+.english-credit { margin: 10px 0 0; font-size: 0.8rem; line-height: 1.5; }
+.english-credit a { display: inline-block; padding: 4px 0; color: #766b5c; border-bottom: 1px solid var(--line); }
+.english-credit a:hover, .english-credit a:focus-visible { color: var(--vermilion); border-bottom-color: var(--vermilion); }
+
 .notes {
   margin-top: 26px;
   padding: 16px 20px;
@@ -398,6 +442,13 @@ html.js .index-view.is-active { display: block; }
   color: var(--vermilion);
 }
 .about p { margin: 0; }
+.about h3 {
+  margin: 14px 0 4px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--vermilion);
+}
 .about a { color: var(--ink); border-bottom: 1px solid var(--line); }
 .about a:hover, .about a:focus-visible { color: var(--vermilion); border-bottom-color: var(--vermilion); }
 
@@ -456,6 +507,7 @@ html.js .index-view.is-active { display: block; }
   .author-bio { padding: 12px 14px; }
   .translation { padding: 12px 14px; }
   .translation p { font-size: 1rem; line-height: 1.85; }
+  .english { padding: 12px 14px; }
   .notes { padding: 12px 14px; }
   .notes-long dl { columns: auto; }
   .poem-nav { font-size: 0.9rem; }

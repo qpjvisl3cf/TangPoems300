@@ -22,6 +22,13 @@ SCENES_FILE = ROOT / "data" / "scenes.json"
 TRANSLATIONS_DIR = ROOT / "data" / "translations"
 NOTES_DIR = ROOT / "data" / "notes"
 NOTES_TWO_COLUMN_MIN = 12
+ENGLISH_DIR = ROOT / "data" / "english"
+ENGLISH_STANZA_LINES = 4
+ENGLISH_STANZA_MIN = 24
+ENGLISH_LICENSE_URL = "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+ENGLISH_SITE_URL = "https://28utscprojects.wordpress.com/tang320/"
+ENGLISH_TRANSLATOR = "曾培慈（Betty Tseng）"
+ENGLISH_ANCHOR = "english-credit"
 
 CSS = """\
 :root {
@@ -368,6 +375,50 @@ html.js .index-view.is-active { display: block; }
 
 .translation p + p { margin-top: 0.7em; }
 
+.english {
+  margin-top: 26px;
+  padding: 16px 20px;
+  background: rgba(255, 255, 255, 0.35);
+  border-left: 3px solid var(--vermilion);
+}
+
+.english h2 {
+  margin: 0 0 8px;
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--vermilion);
+}
+
+.english-text {
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.english-text p { margin: 0; }
+.english-title { font-size: 1.1rem; font-weight: 600; line-height: 1.5; }
+.english-text .english-author {
+  margin: 2px 0 12px;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+/* Hanging indent: wrapped parts of a long line start further in. */
+.english-line {
+  padding-left: 1.6em;
+  text-indent: -1.6em;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.english-stanza + .english-stanza { margin-top: 0.9em; }
+
+.english-credit { margin: 10px 0 0; font-size: 0.8rem; line-height: 1.5; }
+.english-credit a { display: inline-block; padding: 4px 0; color: #766b5c; border-bottom: 1px solid var(--line); }
+.english-credit a:hover, .english-credit a:focus-visible { color: var(--vermilion); border-bottom-color: var(--vermilion); }
+
 .notes {
   margin-top: 26px;
   padding: 16px 20px;
@@ -424,6 +475,13 @@ html.js .index-view.is-active { display: block; }
   color: var(--vermilion);
 }
 .about p { margin: 0; }
+.about h3 {
+  margin: 14px 0 4px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--vermilion);
+}
 .about a { color: var(--ink); border-bottom: 1px solid var(--line); }
 .about a:hover, .about a:focus-visible { color: var(--vermilion); border-bottom-color: var(--vermilion); }
 
@@ -482,6 +540,7 @@ html.js .index-view.is-active { display: block; }
   .author-bio { padding: 12px 14px; }
   .translation { padding: 12px 14px; }
   .translation p { font-size: 1rem; line-height: 1.85; }
+  .english { padding: 12px 14px; }
   .notes { padding: 12px 14px; }
   .notes-long dl { columns: auto; }
   .poem-nav { font-size: 0.9rem; }
@@ -588,7 +647,7 @@ def make_description(poem, translation):
         else:
             desc = prefix + take.rstrip("，、；： ") + "…"
     if len(desc) < 80:
-        desc += "唐詩三百首線上免費閱讀，附注釋、作者簡介與體裁。"
+        desc += "唐詩三百首線上免費閱讀，附英譯、注釋、作者簡介與體裁。"
     if len(desc) > 150:
         desc = desc[:149] + "…"
     return desc
@@ -597,17 +656,34 @@ def make_description(poem, translation):
 def statement_text(poems):
     author_count = len({str(poem["author"]) for poem in poems})
     return (
-        "本站收錄《唐詩三百首》{} 首、{} 位作者，每首一頁，含原文、白話譯文、"
+        "本站收錄《唐詩三百首》{} 首、{} 位作者，每首一頁，含原文、白話譯文、英譯、"
         "注釋、作者簡介與體裁；原文據 Project Gutenberg 電子書 #52323，"
         "並參照中文維基文庫等校改 22 處錯字；白話譯文、注釋與作者簡介由 AI 輔助撰寫，"
-        "僅供參考；免費閱讀。"
-    ).format(len(poems), author_count)
+        "僅供參考；英譯出自{}，採 CC BY-NC-SA 3.0 授權，由 AI 輔助校正；免費閱讀。"
+    ).format(len(poems), author_count, ENGLISH_TRANSLATOR)
+
+
+def english_credit_text():
+    return (
+        "英譯者為{}（{}），採 CC BY-NC-SA 3.0 授權（{}）。"
+        "本站由 AI 輔助校正過誤譯、文法、拼字與譯名，不代表譯者認可這些修改；"
+        "本站英譯以同一授權釋出，僅供非營利使用。"
+    ).format(ENGLISH_TRANSLATOR, ENGLISH_SITE_URL, ENGLISH_LICENSE_URL)
+
+
+def english_credit_html():
+    return (
+        '英譯者為<a href="{}">{}</a>，採 '
+        '<a rel="license" href="{}">CC BY-NC-SA 3.0</a> 授權。'
+        "本站由 AI 輔助校正過誤譯、文法、拼字與譯名，不代表譯者認可這些修改；"
+        "本站英譯以同一授權釋出，僅供非營利使用。"
+    ).format(esc(ENGLISH_SITE_URL), esc(ENGLISH_TRANSLATOR), esc(ENGLISH_LICENSE_URL))
 
 
 def statement_html(poems):
     author_count = len({str(poem["author"]) for poem in poems})
     return (
-        "本站收錄《唐詩三百首》{} 首、{} 位作者，每首一頁，含原文、白話譯文、"
+        "本站收錄《唐詩三百首》{} 首、{} 位作者，每首一頁，含原文、白話譯文、英譯、"
         "注釋、作者簡介與體裁；原文據 "
         '<a href="{}">Project Gutenberg 電子書 #52323</a>，並參照'
         '<a href="{}">中文維基文庫</a>等校改 22 處錯字；'
@@ -685,7 +761,7 @@ def load_notes(directory=None):
     """Merge data/notes/*.json into {poem id: [note, ...]}.
 
     Never raises, like load_translations. part*.json files are read before
-    any other file, so they win over sample.json on duplicate ids.
+    any other file, so they win on duplicate ids.
     """
     directory = NOTES_DIR if directory is None else directory
     merged = {}
@@ -757,6 +833,102 @@ def render_notes(notes):
     )
 
 
+def clean_english(entry):
+    """Return (english dict or None, problem text or None) for one poem."""
+    if not isinstance(entry, dict):
+        return None, "不是物件，已略過"
+    values = {}
+    for key in ("title", "author", "source"):
+        value = entry.get(key)
+        if not isinstance(value, str) or not value.strip():
+            return None, "缺少 {}，已略過".format(key)
+        values[key] = value.strip()
+    if not values["source"].startswith(("https://", "http://")):
+        return None, "的 source 不是網址，已略過"
+    lines = entry.get("lines")
+    if (
+        not isinstance(lines, list)
+        or not lines
+        or not all(isinstance(line, str) and line.strip() for line in lines)
+    ):
+        return None, "的 lines 有缺漏或空行，已略過"
+    values["lines"] = [line.strip() for line in lines]
+    return values, None
+
+
+def load_english(directory=None):
+    """Merge data/english/*.json into {poem id: english dict}.
+
+    Never raises, like load_notes. part*.json files are read before any
+    other file, so they win on duplicate ids.
+    """
+    directory = ENGLISH_DIR if directory is None else directory
+    merged = {}
+    try:
+        if not directory.is_dir():
+            return merged
+        files = sorted(
+            (p for p in directory.glob("*.json") if p.is_file()),
+            key=lambda p: (not p.name.startswith("part"), p.name),
+        )
+    except OSError as error:
+        warn("無法讀取英譯資料夾，略過全部英譯（{}）".format(error))
+        return merged
+
+    for path in files:
+        try:
+            with path.open("r", encoding="utf-8-sig") as handle:
+                data = json.load(handle)
+        except (OSError, ValueError, RecursionError) as error:
+            warn("英譯檔 {} 無法解析，已略過（{}）".format(path.name, error))
+            continue
+        poems = data.get("english") if isinstance(data, dict) else None
+        if not isinstance(poems, dict):
+            warn("英譯檔 {} 格式不符（缺少 english 物件），已略過".format(path.name))
+            continue
+        for pid, entry in poems.items():
+            if pid in merged:
+                warn("英譯 {} 重複出現於 {}，沿用先讀到的版本".format(pid, path.name))
+                continue
+            english, problem = clean_english(entry)
+            if problem:
+                warn("英譯檔 {} 的 {} {}".format(path.name, pid, problem))
+            if english is not None:
+                merged[pid] = english
+    return merged
+
+
+def render_english(english):
+    if not english:
+        return ""
+    lines = [
+        '<p class="english-line">{}</p>'.format(esc(line)) for line in english["lines"]
+    ]
+    size = ENGLISH_STANZA_LINES if len(lines) >= ENGLISH_STANZA_MIN else len(lines)
+    stanzas = "\n".join(
+        '      <div class="english-stanza">\n        {}\n      </div>'.format(
+            "\n        ".join(lines[start:start + size])
+        )
+        for start in range(0, len(lines), size)
+    )
+    return (
+        '  <section class="english">\n'
+        "    <h2>英譯</h2>\n"
+        '    <div class="english-text" lang="en">\n'
+        '      <p class="english-title">{title}</p>\n'
+        '      <p class="english-author">{author}</p>\n'
+        "{stanzas}\n"
+        "    </div>\n"
+        '    <p class="english-credit"><a href="../index.html#{anchor}">英譯出處</a></p>\n'
+        "  </section>\n"
+    ).format(
+        title=esc(english["title"]),
+        author=esc(english["author"]),
+        stanzas=stanzas,
+        anchor=ENGLISH_ANCHOR,
+    )
+
+
 def render_index(poems):
     by_form = {}
     by_author = {}
@@ -793,10 +965,10 @@ def render_index(poems):
     author_groups = "\n    ".join(group(a, by_author[a]) for a in author_keys)
 
     author_count = len(author_keys)
-    title = "唐詩三百首｜原文、白話譯文、注釋與作者簡介"
+    title = "唐詩三百首｜原文、白話譯文、英譯、注釋與作者簡介"
     description = (
         "《唐詩三百首》免費線上閱讀：收錄 {} 首唐詩、{} 位作者，"
-        "每首一頁，附原文、白話譯文、注釋、作者簡介與體裁；"
+        "每首一頁，附原文、白話譯文、英譯、注釋、作者簡介與體裁；"
         "原文據 Project Gutenberg 電子書 #52323，並參照中文維基文庫等校改 22 處錯字。"
     ).format(len(poems), author_count)
 
@@ -880,6 +1052,8 @@ def render_index(poems):
     <section class="about">
       <h2>關於本站</h2>
       <p>{about_html}</p>
+      <h3 id="{english_anchor}">英譯出處</h3>
+      <p>{english_credit}</p>
     </section>
   </main>
 </div>
@@ -892,6 +1066,8 @@ def render_index(poems):
         form_groups=form_groups,
         author_groups=author_groups,
         about_html=about_html,
+        english_anchor=ENGLISH_ANCHOR,
+        english_credit=english_credit_html(),
         script=INDEX_SCRIPT,
     )
 
@@ -2809,7 +2985,8 @@ def render_scene(pid, scene):
 
 
 def render_poem(
-    poem, bio, prev_poem, next_poem, scene=None, translation=None, notes=None
+    poem, bio, prev_poem, next_poem, scene=None, translation=None, notes=None,
+    english=None
 ):
     pid = safe_id(poem["id"])
     lines = "\n".join(
@@ -2871,7 +3048,7 @@ def render_poem(
         )
 
     url = poem_url(poem)
-    title_text = "《{}》原文、白話譯文與注釋｜{}｜{}".format(
+    title_text = "《{}》原文、白話譯文、英譯與注釋｜{}｜{}".format(
         poem["title"], poem["author"], SITE_NAME
     )
     description = make_description(poem, translation)
@@ -2905,6 +3082,19 @@ def render_poem(
         },
         "url": url,
     }
+    if english:
+        creative_work["workTranslation"] = {
+            "@type": "CreativeWork",
+            "name": english["title"],
+            "inLanguage": "en",
+            "translator": {
+                "@type": "Person",
+                "name": ENGLISH_TRANSLATOR,
+                "url": ENGLISH_SITE_URL,
+            },
+            "license": ENGLISH_LICENSE_URL,
+            "isBasedOn": english["source"],
+        }
     breadcrumb = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
@@ -2952,7 +3142,7 @@ def render_poem(
 {lines}
     </div>
   </section>
-{translation_html}{notes_html}{bio_html}  <nav class="poem-nav" aria-label="詩頁導覽">
+{translation_html}{english_html}{notes_html}{bio_html}  <nav class="poem-nav" aria-label="詩頁導覽">
     {nav_items}
   </nav>
 </div>
@@ -2966,6 +3156,7 @@ def render_poem(
         scene_html=scene_html,
         lines=lines,
         translation_html=translation_html,
+        english_html=render_english(english),
         notes_html=render_notes(notes),
         bio_html=bio_html,
         nav_items="\n    ".join(nav_items),
@@ -3029,7 +3220,7 @@ def render_llms_txt(poems):
         "",
         "本站是《唐詩三百首》的免費靜態閱讀網站：{}".format(SITE_URL),
         "首頁提供按體裁與按作者兩種書目索引，每首詩各有獨立頁面，",
-        "收錄原文、白話譯文、注釋、作者簡介與體裁。",
+        "收錄原文、白話譯文、英譯、注釋、作者簡介與體裁。",
         "",
         "## 內容結構",
         "",
@@ -3046,6 +3237,7 @@ def render_llms_txt(poems):
             GUTENBERG_URL, WIKISOURCE_URL
         ),
         "- 白話譯文、注釋與作者簡介：由 AI 輔助撰寫，僅供參考。",
+        "- 英譯：" + english_credit_text(),
         "",
         "## 聲明",
         "",
@@ -3103,7 +3295,7 @@ def render_readme(poems):
     return """\
 # 唐詩三百首
 
-《唐詩三百首》免費線上閱讀網站，收錄 {poem_count} 首詩作與 {author_count} 位作者，每首詩一頁，附原文、白話譯文、注釋、作者簡介與體裁。
+《唐詩三百首》免費線上閱讀網站，收錄 {poem_count} 首詩作與 {author_count} 位作者，每首詩一頁，附原文、白話譯文、英譯、注釋、作者簡介與體裁。
 
 ## 線上網址
 
@@ -3112,7 +3304,7 @@ def render_readme(poems):
 ## 內容
 
 - 首頁：按體裁與按作者兩種書目索引，並有「關於本站」說明。
-- 詩作頁：每首一頁，含原文、白話譯文、注釋、作者簡介與體裁，以及上一首／下一首導覽。
+- 詩作頁：每首一頁，含原文、白話譯文、英譯、注釋、作者簡介與體裁，以及上一首／下一首導覽。
 - 站點檔案：sitemap.xml、robots.txt、llms.txt、404.html。
 
 ## 重建
@@ -3126,6 +3318,7 @@ def render_readme(poems):
 - 原文：Project Gutenberg 電子書 #52323（{gutenberg}）
 - 校改參考：中文維基文庫（{wikisource}）
 - 白話譯文、注釋與作者簡介：由 AI 輔助撰寫，僅供參考
+- 英譯：{english_credit}
 
 ## 聲明
 
@@ -3136,6 +3329,7 @@ def render_readme(poems):
         site_url=SITE_URL,
         gutenberg=GUTENBERG_URL,
         wikisource=WIKISOURCE_URL,
+        english_credit=english_credit_text(),
         statement=statement,
     )
 
@@ -3157,6 +3351,7 @@ def main():
         scenes = {}
     translations = load_translations()
     notes = load_notes()
+    english = load_english()
 
     write_text(ROOT / "assets" / "style.css", CSS)
     write_text(ROOT / "index.html", render_index(poems))
@@ -3173,6 +3368,7 @@ def main():
             scenes.get(pid),
             translations.get(pid),
             notes.get(pid),
+            english.get(pid),
         )
         write_text(ROOT / "poems" / (pid + ".html"), content)
 
