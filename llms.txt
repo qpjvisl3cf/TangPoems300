@@ -1,0 +1,368 @@
+# 唐詩三百首
+
+> 本站收錄《唐詩三百首》320 首、77 位作者，每首一頁，含原文、白話譯文、作者簡介與體裁；原文據 Project Gutenberg 電子書 #52323，並依中文維基文庫校改 18 處錯字；白話譯文與作者簡介由 AI 輔助撰寫，僅供參考；免費閱讀。
+
+## 網站簡介
+
+本站是《唐詩三百首》的免費靜態閱讀網站：https://qpjvisl3cf.github.io/TangPoems300/
+首頁提供按體裁與按作者兩種書目索引，每首詩各有獨立頁面，
+收錄原文、白話譯文、作者簡介與體裁。
+
+## 內容結構
+
+- 首頁（書目）：https://qpjvisl3cf.github.io/TangPoems300/
+- 詩作頁：https://qpjvisl3cf.github.io/TangPoems300/poems/001.html 至 https://qpjvisl3cf.github.io/TangPoems300/poems/320.html，共 320 頁。
+- 網站地圖：https://qpjvisl3cf.github.io/TangPoems300/sitemap.xml
+- 爬蟲規範：https://qpjvisl3cf.github.io/TangPoems300/robots.txt
+
+## 資料來源
+
+- 原文：Project Gutenberg 電子書 #52323（https://www.gutenberg.org/ebooks/52323），並依中文維基文庫（https://zh.wikisource.org/wiki/唐詩三百首）校改 18 處錯字。
+- 白話譯文與作者簡介：由 AI 輔助撰寫，僅供參考。
+
+## 聲明
+
+本站收錄《唐詩三百首》320 首、77 位作者，每首一頁，含原文、白話譯文、作者簡介與體裁；原文據 Project Gutenberg 電子書 #52323，並依中文維基文庫校改 18 處錯字；白話譯文與作者簡介由 AI 輔助撰寫，僅供參考；免費閱讀。
+
+## 詩作一覽（依體裁）
+
+### 五言古詩（35 首）
+
+- [感遇（四首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/001.html) — 張九齡
+- [感遇（四首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/002.html) — 張九齡
+- [感遇（四首之三）](https://qpjvisl3cf.github.io/TangPoems300/poems/003.html) — 張九齡
+- [感遇（四首之四）](https://qpjvisl3cf.github.io/TangPoems300/poems/004.html) — 張九齡
+- [下終南山過斛斯山人宿置酒](https://qpjvisl3cf.github.io/TangPoems300/poems/005.html) — 李白
+- [月下獨酌](https://qpjvisl3cf.github.io/TangPoems300/poems/006.html) — 李白
+- [春思](https://qpjvisl3cf.github.io/TangPoems300/poems/007.html) — 李白
+- [望岳](https://qpjvisl3cf.github.io/TangPoems300/poems/008.html) — 杜甫
+- [贈衛八處士](https://qpjvisl3cf.github.io/TangPoems300/poems/009.html) — 杜甫
+- [佳人](https://qpjvisl3cf.github.io/TangPoems300/poems/010.html) — 杜甫
+- [夢李白（二首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/011.html) — 杜甫
+- [夢李白（二首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/012.html) — 杜甫
+- [送別](https://qpjvisl3cf.github.io/TangPoems300/poems/013.html) — 王維
+- [送綦毋潛落第還鄉](https://qpjvisl3cf.github.io/TangPoems300/poems/014.html) — 王維
+- [青谿](https://qpjvisl3cf.github.io/TangPoems300/poems/015.html) — 王維
+- [渭川田家](https://qpjvisl3cf.github.io/TangPoems300/poems/016.html) — 王維
+- [西施詠](https://qpjvisl3cf.github.io/TangPoems300/poems/017.html) — 王維
+- [秋登蘭山寄張五](https://qpjvisl3cf.github.io/TangPoems300/poems/018.html) — 孟浩然
+- [夏日南亭懷辛大](https://qpjvisl3cf.github.io/TangPoems300/poems/019.html) — 孟浩然
+- [宿業師山房待丁大不至](https://qpjvisl3cf.github.io/TangPoems300/poems/020.html) — 孟浩然
+- [同從弟南齋翫月憶山陰崔少府](https://qpjvisl3cf.github.io/TangPoems300/poems/021.html) — 王昌齡
+- [尋西山隱者不遇](https://qpjvisl3cf.github.io/TangPoems300/poems/022.html) — 邱為
+- [春泛若耶溪](https://qpjvisl3cf.github.io/TangPoems300/poems/023.html) — 綦毋潛
+- [宿王昌齡隱居](https://qpjvisl3cf.github.io/TangPoems300/poems/024.html) — 常建
+- [與高適薛據登慈恩寺浮圖](https://qpjvisl3cf.github.io/TangPoems300/poems/025.html) — 岑參
+- [賊退示官吏](https://qpjvisl3cf.github.io/TangPoems300/poems/026.html) — 元結
+- [郡齋雨中與諸文士燕集](https://qpjvisl3cf.github.io/TangPoems300/poems/027.html) — 韋應物
+- [初發揚子寄元大校書](https://qpjvisl3cf.github.io/TangPoems300/poems/028.html) — 韋應物
+- [寄全椒山中道士](https://qpjvisl3cf.github.io/TangPoems300/poems/029.html) — 韋應物
+- [長安遇馮著](https://qpjvisl3cf.github.io/TangPoems300/poems/030.html) — 韋應物
+- [夕次盱眙縣](https://qpjvisl3cf.github.io/TangPoems300/poems/031.html) — 韋應物
+- [東郊](https://qpjvisl3cf.github.io/TangPoems300/poems/032.html) — 韋應物
+- [送楊氏女](https://qpjvisl3cf.github.io/TangPoems300/poems/033.html) — 韋應物
+- [晨詣超師院讀禪經](https://qpjvisl3cf.github.io/TangPoems300/poems/034.html) — 柳宗元
+- [溪居](https://qpjvisl3cf.github.io/TangPoems300/poems/035.html) — 柳宗元
+
+### 樂府（45 首）
+
+- [塞上曲](https://qpjvisl3cf.github.io/TangPoems300/poems/036.html) — 王昌齡
+- [塞下曲](https://qpjvisl3cf.github.io/TangPoems300/poems/037.html) — 王昌齡
+- [關山月](https://qpjvisl3cf.github.io/TangPoems300/poems/038.html) — 李白
+- [子夜吳歌（春歌）](https://qpjvisl3cf.github.io/TangPoems300/poems/039.html) — 李白
+- [子夜吳歌（夏歌）](https://qpjvisl3cf.github.io/TangPoems300/poems/040.html) — 李白
+- [子夜吳歌（秋歌）](https://qpjvisl3cf.github.io/TangPoems300/poems/041.html) — 李白
+- [子夜吳歌（冬歌）](https://qpjvisl3cf.github.io/TangPoems300/poems/042.html) — 李白
+- [長干行](https://qpjvisl3cf.github.io/TangPoems300/poems/043.html) — 李白
+- [烈女操](https://qpjvisl3cf.github.io/TangPoems300/poems/044.html) — 孟郊
+- [遊子吟](https://qpjvisl3cf.github.io/TangPoems300/poems/045.html) — 孟郊
+- [琵琶行](https://qpjvisl3cf.github.io/TangPoems300/poems/072.html) — 白居易
+- [韓碑](https://qpjvisl3cf.github.io/TangPoems300/poems/073.html) — 李商隱
+- [燕歌行](https://qpjvisl3cf.github.io/TangPoems300/poems/074.html) — 高適
+- [古從軍行](https://qpjvisl3cf.github.io/TangPoems300/poems/075.html) — 李頎
+- [洛陽女兒行](https://qpjvisl3cf.github.io/TangPoems300/poems/076.html) — 王維
+- [老將行](https://qpjvisl3cf.github.io/TangPoems300/poems/077.html) — 王維
+- [桃源行](https://qpjvisl3cf.github.io/TangPoems300/poems/078.html) — 王維
+- [蜀道難](https://qpjvisl3cf.github.io/TangPoems300/poems/079.html) — 李白
+- [長相思（二首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/080.html) — 李白
+- [長相思（二首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/081.html) — 李白
+- [行路難（三首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/082.html) — 李白
+- [行路難（三首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/083.html) — 李白
+- [行路難（三首之三）](https://qpjvisl3cf.github.io/TangPoems300/poems/084.html) — 李白
+- [將進酒](https://qpjvisl3cf.github.io/TangPoems300/poems/085.html) — 李白
+- [兵車行](https://qpjvisl3cf.github.io/TangPoems300/poems/086.html) — 杜甫
+- [麗人行](https://qpjvisl3cf.github.io/TangPoems300/poems/087.html) — 杜甫
+- [哀江頭](https://qpjvisl3cf.github.io/TangPoems300/poems/088.html) — 杜甫
+- [哀王孫](https://qpjvisl3cf.github.io/TangPoems300/poems/089.html) — 杜甫
+- [長干行（二首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/253.html) — 崔顥
+- [長干行（二首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/254.html) — 崔顥
+- [玉階怨](https://qpjvisl3cf.github.io/TangPoems300/poems/255.html) — 李白
+- [塞下曲（四首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/256.html) — 盧綸
+- [塞下曲（四首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/257.html) — 盧綸
+- [塞下曲（四首之三）](https://qpjvisl3cf.github.io/TangPoems300/poems/258.html) — 盧綸
+- [塞下曲（四首之四）](https://qpjvisl3cf.github.io/TangPoems300/poems/259.html) — 盧綸
+- [江南曲](https://qpjvisl3cf.github.io/TangPoems300/poems/260.html) — 李益
+- [渭城曲](https://qpjvisl3cf.github.io/TangPoems300/poems/312.html) — 王維
+- [秋夜曲](https://qpjvisl3cf.github.io/TangPoems300/poems/313.html) — 王維
+- [長信怨](https://qpjvisl3cf.github.io/TangPoems300/poems/314.html) — 王昌齡
+- [出塞](https://qpjvisl3cf.github.io/TangPoems300/poems/315.html) — 王昌齡
+- [清平調（三首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/316.html) — 李白
+- [清平調（三首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/317.html) — 李白
+- [清平調（三首之三）](https://qpjvisl3cf.github.io/TangPoems300/poems/318.html) — 李白
+- [出塞](https://qpjvisl3cf.github.io/TangPoems300/poems/319.html) — 王之渙
+- [金縷衣](https://qpjvisl3cf.github.io/TangPoems300/poems/320.html) — 杜秋娘
+
+### 七言古詩（26 首）
+
+- [登幽州臺歌](https://qpjvisl3cf.github.io/TangPoems300/poems/046.html) — 陳子昂
+- [古意](https://qpjvisl3cf.github.io/TangPoems300/poems/047.html) — 李頎
+- [送陳章甫](https://qpjvisl3cf.github.io/TangPoems300/poems/048.html) — 李頎
+- [琴歌](https://qpjvisl3cf.github.io/TangPoems300/poems/049.html) — 李頎
+- [聽董大彈胡笳聲兼寄語弄房給事](https://qpjvisl3cf.github.io/TangPoems300/poems/050.html) — 李頎
+- [聽安萬善吹觱篥歌](https://qpjvisl3cf.github.io/TangPoems300/poems/051.html) — 李頎
+- [夜歸鹿門歌](https://qpjvisl3cf.github.io/TangPoems300/poems/052.html) — 孟浩然
+- [廬山謠寄盧侍御虛舟](https://qpjvisl3cf.github.io/TangPoems300/poems/053.html) — 李白
+- [夢遊天姥吟留別](https://qpjvisl3cf.github.io/TangPoems300/poems/054.html) — 李白
+- [金陵酒肆留別](https://qpjvisl3cf.github.io/TangPoems300/poems/055.html) — 李白
+- [宣州謝朓樓餞別校書叔雲](https://qpjvisl3cf.github.io/TangPoems300/poems/056.html) — 李白
+- [走馬川行奉送封大夫出師西征](https://qpjvisl3cf.github.io/TangPoems300/poems/057.html) — 岑參
+- [輪臺歌奉送封大夫出師西征](https://qpjvisl3cf.github.io/TangPoems300/poems/058.html) — 岑參
+- [白雪歌送武判官歸](https://qpjvisl3cf.github.io/TangPoems300/poems/059.html) — 岑參
+- [韋諷錄事宅觀曹將軍畫馬圖](https://qpjvisl3cf.github.io/TangPoems300/poems/060.html) — 杜甫
+- [丹青引](https://qpjvisl3cf.github.io/TangPoems300/poems/061.html) — 杜甫
+- [寄韓諫議](https://qpjvisl3cf.github.io/TangPoems300/poems/062.html) — 杜甫
+- [古柏行](https://qpjvisl3cf.github.io/TangPoems300/poems/063.html) — 杜甫
+- [觀公孫大娘弟子舞劍器行](https://qpjvisl3cf.github.io/TangPoems300/poems/064.html) — 杜甫
+- [石魚湖上醉歌](https://qpjvisl3cf.github.io/TangPoems300/poems/065.html) — 元結
+- [山石](https://qpjvisl3cf.github.io/TangPoems300/poems/066.html) — 韓愈
+- [八月十五夜贈張功曹](https://qpjvisl3cf.github.io/TangPoems300/poems/067.html) — 韓愈
+- [謁衡岳廟遂宿嶽寺題門樓](https://qpjvisl3cf.github.io/TangPoems300/poems/068.html) — 韓愈
+- [石鼓歌](https://qpjvisl3cf.github.io/TangPoems300/poems/069.html) — 韓愈
+- [漁翁](https://qpjvisl3cf.github.io/TangPoems300/poems/070.html) — 柳宗元
+- [長恨歌](https://qpjvisl3cf.github.io/TangPoems300/poems/071.html) — 白居易
+
+### 五言律詩（80 首）
+
+- [經魯祭孔子而歎之](https://qpjvisl3cf.github.io/TangPoems300/poems/090.html) — 唐玄宗
+- [望月懷遠](https://qpjvisl3cf.github.io/TangPoems300/poems/091.html) — 張九齡
+- [送杜少府之任蜀川](https://qpjvisl3cf.github.io/TangPoems300/poems/092.html) — 王勃
+- [在獄詠蟬](https://qpjvisl3cf.github.io/TangPoems300/poems/093.html) — 駱賓王
+- [和晉陵陸丞相早春遊望](https://qpjvisl3cf.github.io/TangPoems300/poems/094.html) — 杜審言
+- [雜詩](https://qpjvisl3cf.github.io/TangPoems300/poems/095.html) — 沈佺期
+- [題大庾嶺北驛](https://qpjvisl3cf.github.io/TangPoems300/poems/096.html) — 宋之問
+- [次北固山下](https://qpjvisl3cf.github.io/TangPoems300/poems/097.html) — 王灣
+- [題破山寺後禪院](https://qpjvisl3cf.github.io/TangPoems300/poems/098.html) — 常建
+- [寄左省杜拾遺](https://qpjvisl3cf.github.io/TangPoems300/poems/099.html) — 岑參
+- [贈孟浩然](https://qpjvisl3cf.github.io/TangPoems300/poems/100.html) — 李白
+- [渡荊門送別](https://qpjvisl3cf.github.io/TangPoems300/poems/101.html) — 李白
+- [送友人](https://qpjvisl3cf.github.io/TangPoems300/poems/102.html) — 李白
+- [聽蜀僧濬彈琴](https://qpjvisl3cf.github.io/TangPoems300/poems/103.html) — 李白
+- [夜泊牛渚懷古](https://qpjvisl3cf.github.io/TangPoems300/poems/104.html) — 李白
+- [月夜](https://qpjvisl3cf.github.io/TangPoems300/poems/105.html) — 杜甫
+- [春望](https://qpjvisl3cf.github.io/TangPoems300/poems/106.html) — 杜甫
+- [春宿左省](https://qpjvisl3cf.github.io/TangPoems300/poems/107.html) — 杜甫
+- [至德二載甫自京金光門出，問道歸鳳翔。乾元初從左拾遺移華州掾。與親故別，因出此門。有悲往事。](https://qpjvisl3cf.github.io/TangPoems300/poems/108.html) — 杜甫
+- [月夜憶舍弟](https://qpjvisl3cf.github.io/TangPoems300/poems/109.html) — 杜甫
+- [天末懷李白](https://qpjvisl3cf.github.io/TangPoems300/poems/110.html) — 杜甫
+- [奉濟驛重送嚴公四韻](https://qpjvisl3cf.github.io/TangPoems300/poems/111.html) — 杜甫
+- [別房太尉墓](https://qpjvisl3cf.github.io/TangPoems300/poems/112.html) — 杜甫
+- [旅夜書懷](https://qpjvisl3cf.github.io/TangPoems300/poems/113.html) — 杜甫
+- [登岳陽樓](https://qpjvisl3cf.github.io/TangPoems300/poems/114.html) — 杜甫
+- [輞川閑居贈裴秀才迪](https://qpjvisl3cf.github.io/TangPoems300/poems/115.html) — 王維
+- [山居秋暝](https://qpjvisl3cf.github.io/TangPoems300/poems/116.html) — 王維
+- [歸嵩山作](https://qpjvisl3cf.github.io/TangPoems300/poems/117.html) — 王維
+- [終南山](https://qpjvisl3cf.github.io/TangPoems300/poems/118.html) — 王維
+- [酬張少府](https://qpjvisl3cf.github.io/TangPoems300/poems/119.html) — 王維
+- [過香積寺](https://qpjvisl3cf.github.io/TangPoems300/poems/120.html) — 王維
+- [送梓州李使君](https://qpjvisl3cf.github.io/TangPoems300/poems/121.html) — 王維
+- [漢江臨眺](https://qpjvisl3cf.github.io/TangPoems300/poems/122.html) — 王維
+- [終南別業](https://qpjvisl3cf.github.io/TangPoems300/poems/123.html) — 王維
+- [臨洞庭上張丞相](https://qpjvisl3cf.github.io/TangPoems300/poems/124.html) — 孟浩然
+- [與諸子登峴山](https://qpjvisl3cf.github.io/TangPoems300/poems/125.html) — 孟浩然
+- [宴梅道士山房](https://qpjvisl3cf.github.io/TangPoems300/poems/126.html) — 孟浩然
+- [歲暮歸南山](https://qpjvisl3cf.github.io/TangPoems300/poems/127.html) — 孟浩然
+- [過故人莊](https://qpjvisl3cf.github.io/TangPoems300/poems/128.html) — 孟浩然
+- [秦中寄遠上人](https://qpjvisl3cf.github.io/TangPoems300/poems/129.html) — 孟浩然
+- [宿桐廬江寄廣陵舊遊](https://qpjvisl3cf.github.io/TangPoems300/poems/130.html) — 孟浩然
+- [留別王維](https://qpjvisl3cf.github.io/TangPoems300/poems/131.html) — 孟浩然
+- [早寒有懷](https://qpjvisl3cf.github.io/TangPoems300/poems/132.html) — 孟浩然
+- [秋日登吳公臺上寺遠眺](https://qpjvisl3cf.github.io/TangPoems300/poems/133.html) — 劉長卿
+- [送李中丞歸漢陽別業](https://qpjvisl3cf.github.io/TangPoems300/poems/134.html) — 劉長卿
+- [餞別王十一南遊](https://qpjvisl3cf.github.io/TangPoems300/poems/135.html) — 劉長卿
+- [尋南溪常道士](https://qpjvisl3cf.github.io/TangPoems300/poems/136.html) — 劉長卿
+- [新年作](https://qpjvisl3cf.github.io/TangPoems300/poems/137.html) — 劉長卿
+- [送僧歸日本](https://qpjvisl3cf.github.io/TangPoems300/poems/138.html) — 錢起
+- [谷口書齋寄楊補闕](https://qpjvisl3cf.github.io/TangPoems300/poems/139.html) — 錢起
+- [淮上喜會梁川故人](https://qpjvisl3cf.github.io/TangPoems300/poems/140.html) — 韋應物
+- [賦得暮雨送李曹](https://qpjvisl3cf.github.io/TangPoems300/poems/141.html) — 韋應物
+- [酬程近即事見贈](https://qpjvisl3cf.github.io/TangPoems300/poems/142.html) — 韓翃
+- [闕題](https://qpjvisl3cf.github.io/TangPoems300/poems/143.html) — 劉春虛
+- [江鄉故人偶集客舍](https://qpjvisl3cf.github.io/TangPoems300/poems/144.html) — 戴叔倫
+- [送李端](https://qpjvisl3cf.github.io/TangPoems300/poems/145.html) — 盧綸
+- [喜見外弟又言別](https://qpjvisl3cf.github.io/TangPoems300/poems/146.html) — 李益
+- [雲陽館與韓紳宿別](https://qpjvisl3cf.github.io/TangPoems300/poems/147.html) — 司空曙
+- [喜外弟盧綸見宿](https://qpjvisl3cf.github.io/TangPoems300/poems/148.html) — 司空曙
+- [賊平後送人北歸](https://qpjvisl3cf.github.io/TangPoems300/poems/149.html) — 司空曙
+- [蜀先主廟](https://qpjvisl3cf.github.io/TangPoems300/poems/150.html) — 劉禹錫
+- [沒蕃故人](https://qpjvisl3cf.github.io/TangPoems300/poems/151.html) — 張籍
+- [草](https://qpjvisl3cf.github.io/TangPoems300/poems/152.html) — 白居易
+- [旅宿](https://qpjvisl3cf.github.io/TangPoems300/poems/153.html) — 杜牧
+- [秋日赴闕題潼關驛樓](https://qpjvisl3cf.github.io/TangPoems300/poems/154.html) — 許渾
+- [早秋](https://qpjvisl3cf.github.io/TangPoems300/poems/155.html) — 許渾
+- [蟬](https://qpjvisl3cf.github.io/TangPoems300/poems/156.html) — 李商隱
+- [風雨](https://qpjvisl3cf.github.io/TangPoems300/poems/157.html) — 李商隱
+- [落花](https://qpjvisl3cf.github.io/TangPoems300/poems/158.html) — 李商隱
+- [涼思](https://qpjvisl3cf.github.io/TangPoems300/poems/159.html) — 李商隱
+- [北青蘿](https://qpjvisl3cf.github.io/TangPoems300/poems/160.html) — 李商隱
+- [送人東遊](https://qpjvisl3cf.github.io/TangPoems300/poems/161.html) — 溫庭筠
+- [灞上秋居](https://qpjvisl3cf.github.io/TangPoems300/poems/162.html) — 馬戴
+- [楚江懷古](https://qpjvisl3cf.github.io/TangPoems300/poems/163.html) — 馬戴
+- [書邊事](https://qpjvisl3cf.github.io/TangPoems300/poems/164.html) — 張喬
+- [除夜有懷](https://qpjvisl3cf.github.io/TangPoems300/poems/165.html) — 崔塗
+- [孤雁](https://qpjvisl3cf.github.io/TangPoems300/poems/166.html) — 崔塗
+- [春宮怨](https://qpjvisl3cf.github.io/TangPoems300/poems/167.html) — 杜荀鶴
+- [章臺夜思](https://qpjvisl3cf.github.io/TangPoems300/poems/168.html) — 韋莊
+- [尋陸鴻漸不遇](https://qpjvisl3cf.github.io/TangPoems300/poems/169.html) — 皎然
+
+### 七言律詩（54 首）
+
+- [黃鶴樓](https://qpjvisl3cf.github.io/TangPoems300/poems/170.html) — 崔顥
+- [行經華陰](https://qpjvisl3cf.github.io/TangPoems300/poems/171.html) — 崔顥
+- [望薊門](https://qpjvisl3cf.github.io/TangPoems300/poems/172.html) — 祖詠
+- [送魏萬之京](https://qpjvisl3cf.github.io/TangPoems300/poems/173.html) — 李頎
+- [九月登望仙臺呈劉明府](https://qpjvisl3cf.github.io/TangPoems300/poems/174.html) — 崔曙
+- [登金陵鳳凰臺](https://qpjvisl3cf.github.io/TangPoems300/poems/175.html) — 李白
+- [送李少府貶峽中王少府貶長沙](https://qpjvisl3cf.github.io/TangPoems300/poems/176.html) — 高適
+- [和賈至舍人早朝大明宮之作](https://qpjvisl3cf.github.io/TangPoems300/poems/177.html) — 岑參
+- [和賈至舍人早朝大明宮之作](https://qpjvisl3cf.github.io/TangPoems300/poems/178.html) — 王維
+- [奉和聖製從蓬萊向興慶閣道中留春雨中春望之作應制](https://qpjvisl3cf.github.io/TangPoems300/poems/179.html) — 王維
+- [積雨輞川莊作](https://qpjvisl3cf.github.io/TangPoems300/poems/180.html) — 王維
+- [酬郭給事](https://qpjvisl3cf.github.io/TangPoems300/poems/181.html) — 王維
+- [蜀相](https://qpjvisl3cf.github.io/TangPoems300/poems/182.html) — 杜甫
+- [客至](https://qpjvisl3cf.github.io/TangPoems300/poems/183.html) — 杜甫
+- [野望](https://qpjvisl3cf.github.io/TangPoems300/poems/184.html) — 杜甫
+- [聞官軍收河南河北](https://qpjvisl3cf.github.io/TangPoems300/poems/185.html) — 杜甫
+- [登高](https://qpjvisl3cf.github.io/TangPoems300/poems/186.html) — 杜甫
+- [登樓](https://qpjvisl3cf.github.io/TangPoems300/poems/187.html) — 杜甫
+- [宿府](https://qpjvisl3cf.github.io/TangPoems300/poems/188.html) — 杜甫
+- [閣夜](https://qpjvisl3cf.github.io/TangPoems300/poems/189.html) — 杜甫
+- [詠懷古跡（五首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/190.html) — 杜甫
+- [詠懷古跡（五首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/191.html) — 杜甫
+- [詠懷古跡（五首之三）](https://qpjvisl3cf.github.io/TangPoems300/poems/192.html) — 杜甫
+- [詠懷古跡（五首之四）](https://qpjvisl3cf.github.io/TangPoems300/poems/193.html) — 杜甫
+- [詠懷古跡（五首之五）](https://qpjvisl3cf.github.io/TangPoems300/poems/194.html) — 杜甫
+- [江州重別薛六柳八二員外](https://qpjvisl3cf.github.io/TangPoems300/poems/195.html) — 劉長卿
+- [長沙過賈誼宅](https://qpjvisl3cf.github.io/TangPoems300/poems/196.html) — 劉長卿
+- [自夏口至鸚鵡洲夕望岳陽寄元中丞](https://qpjvisl3cf.github.io/TangPoems300/poems/197.html) — 劉長卿
+- [贈闕下裴舍人](https://qpjvisl3cf.github.io/TangPoems300/poems/198.html) — 錢起
+- [寄李儋元錫](https://qpjvisl3cf.github.io/TangPoems300/poems/199.html) — 韋應物
+- [同題仙游觀](https://qpjvisl3cf.github.io/TangPoems300/poems/200.html) — 韓翃
+- [春思](https://qpjvisl3cf.github.io/TangPoems300/poems/201.html) — 皇甫冉
+- [晚次鄂州](https://qpjvisl3cf.github.io/TangPoems300/poems/202.html) — 盧綸
+- [登柳州城樓寄漳汀封連四州刺史](https://qpjvisl3cf.github.io/TangPoems300/poems/203.html) — 柳宗元
+- [西塞山懷古](https://qpjvisl3cf.github.io/TangPoems300/poems/204.html) — 劉禹錫
+- [遣悲懷（三首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/205.html) — 元稹
+- [遣悲懷（三首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/206.html) — 元稹
+- [遣悲懷（三首之三）](https://qpjvisl3cf.github.io/TangPoems300/poems/207.html) — 元稹
+- [自河南經亂，關內阻饑，兄弟離散，各在一處。因望月有感，聊書所懷，寄上浮梁大兄，於潛七兄，烏江十五兄，兼示符離及下邽弟妹。](https://qpjvisl3cf.github.io/TangPoems300/poems/208.html) — 白居易
+- [錦瑟](https://qpjvisl3cf.github.io/TangPoems300/poems/209.html) — 李商隱
+- [無題](https://qpjvisl3cf.github.io/TangPoems300/poems/210.html) — 李商隱
+- [隋宮](https://qpjvisl3cf.github.io/TangPoems300/poems/211.html) — 李商隱
+- [無題（二首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/212.html) — 李商隱
+- [無題（二首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/213.html) — 李商隱
+- [籌筆驛](https://qpjvisl3cf.github.io/TangPoems300/poems/214.html) — 李商隱
+- [無題](https://qpjvisl3cf.github.io/TangPoems300/poems/215.html) — 李商隱
+- [春雨](https://qpjvisl3cf.github.io/TangPoems300/poems/216.html) — 李商隱
+- [無題（二首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/217.html) — 李商隱
+- [無題（二首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/218.html) — 李商隱
+- [利洲南渡](https://qpjvisl3cf.github.io/TangPoems300/poems/219.html) — 溫庭筠
+- [蘇武廟](https://qpjvisl3cf.github.io/TangPoems300/poems/220.html) — 溫庭筠
+- [宮詞](https://qpjvisl3cf.github.io/TangPoems300/poems/221.html) — 薛逢
+- [貧女](https://qpjvisl3cf.github.io/TangPoems300/poems/222.html) — 秦韜玉
+- [獨不見](https://qpjvisl3cf.github.io/TangPoems300/poems/223.html) — 沈佺期
+
+### 五言絕句（29 首）
+
+- [鹿柴](https://qpjvisl3cf.github.io/TangPoems300/poems/224.html) — 王維
+- [竹里館](https://qpjvisl3cf.github.io/TangPoems300/poems/225.html) — 王維
+- [送別](https://qpjvisl3cf.github.io/TangPoems300/poems/226.html) — 王維
+- [相思](https://qpjvisl3cf.github.io/TangPoems300/poems/227.html) — 王維
+- [雜詩](https://qpjvisl3cf.github.io/TangPoems300/poems/228.html) — 王維
+- [送崔九](https://qpjvisl3cf.github.io/TangPoems300/poems/229.html) — 裴迪
+- [終南望餘雪](https://qpjvisl3cf.github.io/TangPoems300/poems/230.html) — 祖詠
+- [宿建德江](https://qpjvisl3cf.github.io/TangPoems300/poems/231.html) — 孟浩然
+- [春曉](https://qpjvisl3cf.github.io/TangPoems300/poems/232.html) — 孟浩然
+- [夜思](https://qpjvisl3cf.github.io/TangPoems300/poems/233.html) — 李白
+- [怨情](https://qpjvisl3cf.github.io/TangPoems300/poems/234.html) — 李白
+- [八陣圖](https://qpjvisl3cf.github.io/TangPoems300/poems/235.html) — 杜甫
+- [登鸛雀樓](https://qpjvisl3cf.github.io/TangPoems300/poems/236.html) — 王之渙
+- [送靈澈](https://qpjvisl3cf.github.io/TangPoems300/poems/237.html) — 劉長卿
+- [彈琴](https://qpjvisl3cf.github.io/TangPoems300/poems/238.html) — 劉長卿
+- [送上人](https://qpjvisl3cf.github.io/TangPoems300/poems/239.html) — 劉長卿
+- [秋夜寄邱員外](https://qpjvisl3cf.github.io/TangPoems300/poems/240.html) — 韋應物
+- [聽箏](https://qpjvisl3cf.github.io/TangPoems300/poems/241.html) — 李端
+- [新嫁娘](https://qpjvisl3cf.github.io/TangPoems300/poems/242.html) — 王建
+- [玉臺體](https://qpjvisl3cf.github.io/TangPoems300/poems/243.html) — 權德輿
+- [江雪](https://qpjvisl3cf.github.io/TangPoems300/poems/244.html) — 柳宗元
+- [行宮](https://qpjvisl3cf.github.io/TangPoems300/poems/245.html) — 元稹
+- [問劉十九](https://qpjvisl3cf.github.io/TangPoems300/poems/246.html) — 白居易
+- [何滿子](https://qpjvisl3cf.github.io/TangPoems300/poems/247.html) — 張祜
+- [登樂遊原](https://qpjvisl3cf.github.io/TangPoems300/poems/248.html) — 李商隱
+- [尋隱者不遇](https://qpjvisl3cf.github.io/TangPoems300/poems/249.html) — 賈島
+- [渡漢江](https://qpjvisl3cf.github.io/TangPoems300/poems/250.html) — 李頻
+- [春怨](https://qpjvisl3cf.github.io/TangPoems300/poems/251.html) — 金昌緒
+- [哥舒歌](https://qpjvisl3cf.github.io/TangPoems300/poems/252.html) — 西鄙人
+
+### 七言絕句（51 首）
+
+- [回鄉偶書](https://qpjvisl3cf.github.io/TangPoems300/poems/261.html) — 賀知章
+- [桃花谿](https://qpjvisl3cf.github.io/TangPoems300/poems/262.html) — 張旭
+- [九月九日憶山東兄弟](https://qpjvisl3cf.github.io/TangPoems300/poems/263.html) — 王維
+- [芙蓉樓送辛漸](https://qpjvisl3cf.github.io/TangPoems300/poems/264.html) — 王昌齡
+- [閨怨](https://qpjvisl3cf.github.io/TangPoems300/poems/265.html) — 王昌齡
+- [春宮曲](https://qpjvisl3cf.github.io/TangPoems300/poems/266.html) — 王昌齡
+- [涼州詞](https://qpjvisl3cf.github.io/TangPoems300/poems/267.html) — 王翰
+- [送孟浩然之廣陵](https://qpjvisl3cf.github.io/TangPoems300/poems/268.html) — 李白
+- [下江陵](https://qpjvisl3cf.github.io/TangPoems300/poems/269.html) — 李白
+- [逢入京使](https://qpjvisl3cf.github.io/TangPoems300/poems/270.html) — 岑參
+- [江南逢李龜年](https://qpjvisl3cf.github.io/TangPoems300/poems/271.html) — 杜甫
+- [滁州西澗](https://qpjvisl3cf.github.io/TangPoems300/poems/272.html) — 韋應物
+- [楓橋夜泊](https://qpjvisl3cf.github.io/TangPoems300/poems/273.html) — 張繼
+- [寒食](https://qpjvisl3cf.github.io/TangPoems300/poems/274.html) — 韓翃
+- [月夜](https://qpjvisl3cf.github.io/TangPoems300/poems/275.html) — 劉方平
+- [春怨](https://qpjvisl3cf.github.io/TangPoems300/poems/276.html) — 劉方平
+- [征人怨](https://qpjvisl3cf.github.io/TangPoems300/poems/277.html) — 柳中庸
+- [宮詞](https://qpjvisl3cf.github.io/TangPoems300/poems/278.html) — 顧況
+- [夜上受降城聞笛](https://qpjvisl3cf.github.io/TangPoems300/poems/279.html) — 李益
+- [烏衣巷](https://qpjvisl3cf.github.io/TangPoems300/poems/280.html) — 劉禹錫
+- [春詞](https://qpjvisl3cf.github.io/TangPoems300/poems/281.html) — 劉禹錫
+- [宮詞](https://qpjvisl3cf.github.io/TangPoems300/poems/282.html) — 白居易
+- [贈內人](https://qpjvisl3cf.github.io/TangPoems300/poems/283.html) — 張祜
+- [集靈臺（二首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/284.html) — 張祜
+- [集靈臺（二首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/285.html) — 張祜
+- [題金陵渡](https://qpjvisl3cf.github.io/TangPoems300/poems/286.html) — 張祜
+- [宮中詞](https://qpjvisl3cf.github.io/TangPoems300/poems/287.html) — 朱慶餘
+- [近試上張水部](https://qpjvisl3cf.github.io/TangPoems300/poems/288.html) — 朱慶餘
+- [將赴吳興登樂遊原](https://qpjvisl3cf.github.io/TangPoems300/poems/289.html) — 杜牧
+- [赤壁](https://qpjvisl3cf.github.io/TangPoems300/poems/290.html) — 杜牧
+- [泊秦淮](https://qpjvisl3cf.github.io/TangPoems300/poems/291.html) — 杜牧
+- [寄揚州韓綽判官](https://qpjvisl3cf.github.io/TangPoems300/poems/292.html) — 杜牧
+- [遣懷](https://qpjvisl3cf.github.io/TangPoems300/poems/293.html) — 杜牧
+- [秋夕](https://qpjvisl3cf.github.io/TangPoems300/poems/294.html) — 杜牧
+- [贈別（二首之一）](https://qpjvisl3cf.github.io/TangPoems300/poems/295.html) — 杜牧
+- [贈別（二首之二）](https://qpjvisl3cf.github.io/TangPoems300/poems/296.html) — 杜牧
+- [金谷園](https://qpjvisl3cf.github.io/TangPoems300/poems/297.html) — 杜牧
+- [夜雨寄北](https://qpjvisl3cf.github.io/TangPoems300/poems/298.html) — 李商隱
+- [寄令狐郎中](https://qpjvisl3cf.github.io/TangPoems300/poems/299.html) — 李商隱
+- [為有](https://qpjvisl3cf.github.io/TangPoems300/poems/300.html) — 李商隱
+- [隋宮](https://qpjvisl3cf.github.io/TangPoems300/poems/301.html) — 李商隱
+- [瑤池](https://qpjvisl3cf.github.io/TangPoems300/poems/302.html) — 李商隱
+- [嫦娥](https://qpjvisl3cf.github.io/TangPoems300/poems/303.html) — 李商隱
+- [賈生](https://qpjvisl3cf.github.io/TangPoems300/poems/304.html) — 李商隱
+- [瑤瑟怨](https://qpjvisl3cf.github.io/TangPoems300/poems/305.html) — 溫庭筠
+- [馬嵬坡](https://qpjvisl3cf.github.io/TangPoems300/poems/306.html) — 鄭畋
+- [已涼](https://qpjvisl3cf.github.io/TangPoems300/poems/307.html) — 韓偓
+- [金陵圖](https://qpjvisl3cf.github.io/TangPoems300/poems/308.html) — 韋莊
+- [隴西行](https://qpjvisl3cf.github.io/TangPoems300/poems/309.html) — 陳陶
+- [寄人](https://qpjvisl3cf.github.io/TangPoems300/poems/310.html) — 張泌
+- [雜詩](https://qpjvisl3cf.github.io/TangPoems300/poems/311.html) — 無名氏

@@ -7,6 +7,13 @@ import json
 import math
 import random
 from pathlib import Path
+from urllib.parse import urlsplit
+
+SITE_URL = "https://qpjvisl3cf.github.io/TangPoems300/"
+SITE_NAME = "唐詩三百首"
+SITE_PATH = urlsplit(SITE_URL).path
+GUTENBERG_URL = "https://www.gutenberg.org/ebooks/52323"
+WIKISOURCE_URL = "https://zh.wikisource.org/wiki/唐詩三百首"
 
 ROOT = Path(__file__).resolve().parent
 DATA_FILE = ROOT / "data" / "poems.json"
@@ -359,6 +366,25 @@ html.js .index-view.is-active { display: block; }
 
 .translation p + p { margin-top: 0.7em; }
 
+.about {
+  margin-top: 36px;
+  padding: 14px 2px 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.85;
+}
+.about h2 {
+  margin: 0 0 6px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--vermilion);
+}
+.about p { margin: 0; }
+.about a { color: var(--ink); border-bottom: 1px solid var(--line); }
+.about a:hover, .about a:focus-visible { color: var(--vermilion); border-bottom-color: var(--vermilion); }
+
 .poem-nav {
   display: flex;
   flex-wrap: wrap;
@@ -464,6 +490,87 @@ def warn(message):
         print(text.encode("ascii", "backslashreplace").decode("ascii"))
 
 
+def poem_url(poem):
+    return SITE_URL + "poems/" + safe_id(poem["id"]) + ".html"
+
+
+def json_ld_script(data):
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    payload = (
+        payload.replace("</", "<\\/")
+        .replace("\u2028", "\\u2028")
+        .replace("\u2029", "\\u2029")
+    )
+    return '<script type="application/ld+json">{}</script>'.format(payload)
+
+
+def meta_head_lines(title, description, canonical, og_type):
+    return [
+        '<title>{}</title>'.format(esc(title)),
+        '<meta name="description" content="{}">'.format(esc(description)),
+        '<link rel="canonical" href="{}">'.format(esc(canonical)),
+        '<meta property="og:type" content="{}">'.format(esc(og_type)),
+        '<meta property="og:title" content="{}">'.format(esc(title)),
+        '<meta property="og:description" content="{}">'.format(esc(description)),
+        '<meta property="og:url" content="{}">'.format(esc(canonical)),
+        '<meta property="og:site_name" content="{}">'.format(esc(SITE_NAME)),
+        '<meta property="og:locale" content="zh_TW">',
+        '<meta name="twitter:card" content="summary">',
+    ]
+
+
+def make_description(poem, translation):
+    title = str(poem["title"])
+    author = str(poem["author"])
+    form = str(poem["form"])
+    first_two = "".join(str(line) for line in poem.get("lines", [])[:2])
+    trans = " ".join(str(translation or "").split())
+    if not trans:
+        trans = "本詩白話譯文尚待補齊。"
+    prefix = "《{}》{}｜{}·{}｜原文：{}白話譯文：".format(
+        title, author, SITE_NAME, form, first_two
+    )
+    budget = 150 - len(prefix)
+    if budget < 1:
+        prefix = "《{}》{}：".format(title, author)
+        budget = 150 - len(prefix)
+    if len(trans) <= budget:
+        desc = prefix + trans
+    else:
+        take = trans[: budget - 1]
+        cut = max(take.rfind(ch) for ch in "。！？；")
+        if cut >= len(take) * 0.55:
+            desc = prefix + take[: cut + 1]
+        else:
+            desc = prefix + take.rstrip("，、；： ") + "…"
+    if len(desc) < 80:
+        desc += "唐詩三百首線上免費閱讀，附作者簡介與體裁。"
+    if len(desc) > 150:
+        desc = desc[:149] + "…"
+    return desc
+
+
+def statement_text(poems):
+    author_count = len({str(poem["author"]) for poem in poems})
+    return (
+        "本站收錄《唐詩三百首》{} 首、{} 位作者，每首一頁，含原文、白話譯文、"
+        "作者簡介與體裁；原文據 Project Gutenberg 電子書 #52323，"
+        "並依中文維基文庫校改 18 處錯字；白話譯文與作者簡介由 AI 輔助撰寫，"
+        "僅供參考；免費閱讀。"
+    ).format(len(poems), author_count)
+
+
+def statement_html(poems):
+    author_count = len({str(poem["author"]) for poem in poems})
+    return (
+        "本站收錄《唐詩三百首》{} 首、{} 位作者，每首一頁，含原文、白話譯文、"
+        "作者簡介與體裁；原文據 "
+        '<a href="{}">Project Gutenberg 電子書 #52323</a>，並依'
+        '<a href="{}">中文維基文庫</a>校改 18 處錯字；'
+        "白話譯文與作者簡介由 AI 輔助撰寫，僅供參考；免費閱讀。"
+    ).format(len(poems), author_count, GUTENBERG_URL, WIKISOURCE_URL)
+
+
 def load_translations(directory=None):
     """Merge data/translations/part*.json into {poem id: translation text}.
 
@@ -543,15 +650,64 @@ def render_index(poems):
     form_groups = "\n    ".join(group(f, by_form[f]) for f in form_keys)
     author_groups = "\n    ".join(group(a, by_author[a]) for a in author_keys)
 
+    author_count = len(author_keys)
+    title = "唐詩三百首｜原文、白話譯文與作者簡介"
+    description = (
+        "《唐詩三百首》免費線上閱讀：收錄 {} 首唐詩、{} 位作者，"
+        "每首一頁，附原文、白話譯文、作者簡介與體裁；"
+        "原文據 Project Gutenberg 電子書 #52323，並依中文維基文庫校改 18 處錯字。"
+    ).format(len(poems), author_count)
+
+    item_list = {
+        "@type": "ItemList",
+        "numberOfItems": len(poems),
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": index,
+                "name": str(poem["title"]),
+                "url": poem_url(poem),
+            }
+            for index, poem in enumerate(poems, 1)
+        ],
+    }
+    json_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "name": SITE_NAME,
+                "url": SITE_URL,
+                "inLanguage": "zh-Hant",
+                "description": description,
+            },
+            {
+                "@type": "Book",
+                "name": SITE_NAME,
+                "editor": {"@type": "Person", "name": "蘅塘退士"},
+                "inLanguage": "zh-Hant",
+                "url": SITE_URL,
+                "description": description,
+            },
+            item_list,
+        ],
+    }
+    head_lines = [
+        '<meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1">',
+    ]
+    head_lines.extend(meta_head_lines(title, description, SITE_URL, "website"))
+    head_lines.append(json_ld_script(json_ld))
+    head_lines.append('<link rel="stylesheet" href="assets/style.css">')
+    head_lines.append("<script>document.documentElement.classList.add('js');</script>")
+    head_html = "\n".join(head_lines)
+    about_html = statement_html(poems)
+
     return """\
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>唐詩三百首</title>
-<link rel="stylesheet" href="assets/style.css">
-<script>document.documentElement.classList.add('js');</script>
+{head_html}
 </head>
 <body>
 <div class="page">
@@ -579,13 +735,23 @@ def render_index(poems):
     <div class="index-view" id="view-author">
     {author_groups}
     </div>
+    <section class="about">
+      <h2>關於本站</h2>
+      <p>{about_html}</p>
+    </section>
   </main>
 </div>
 <script>
 {script}</script>
 </body>
 </html>
-""".format(form_groups=form_groups, author_groups=author_groups, script=INDEX_SCRIPT)
+""".format(
+        head_html=head_html,
+        form_groups=form_groups,
+        author_groups=author_groups,
+        about_html=about_html,
+        script=INDEX_SCRIPT,
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -2560,14 +2726,75 @@ def render_poem(poem, bio, prev_poem, next_poem, scene=None, translation=None):
             )
         )
 
+    url = poem_url(poem)
+    title_text = "《{}》原文與白話譯文｜{}｜{}".format(
+        poem["title"], poem["author"], SITE_NAME
+    )
+    description = make_description(poem, translation)
+    head_lines = [
+        '<meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1">',
+    ]
+    head_lines.extend(meta_head_lines(title_text, description, url, "article"))
+    if prev_poem is not None:
+        head_lines.append(
+            '<link rel="prev" href="{}">'.format(esc(poem_url(prev_poem)))
+        )
+    if next_poem is not None:
+        head_lines.append(
+            '<link rel="next" href="{}">'.format(esc(poem_url(next_poem)))
+        )
+    creative_work = {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": str(poem["title"]),
+        "author": {"@type": "Person", "name": str(poem["author"])},
+        "genre": str(poem["form"]),
+        "inLanguage": "zh-Hant",
+        "text": "\n".join(str(line) for line in poem["lines"]),
+        "abstract": str(translation or ""),
+        "isPartOf": {
+            "@type": "Book",
+            "name": SITE_NAME,
+            "editor": {"@type": "Person", "name": "蘅塘退士"},
+            "url": SITE_URL,
+        },
+        "url": url,
+    }
+    breadcrumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": SITE_NAME,
+                "item": SITE_URL,
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": str(poem["form"]),
+                "item": SITE_URL + "#view-form",
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": str(poem["title"]),
+                "item": url,
+            },
+        ],
+    }
+    head_lines.append(json_ld_script(creative_work))
+    head_lines.append(json_ld_script(breadcrumb))
+    head_lines.append('<link rel="stylesheet" href="../assets/style.css">')
+    head_html = "\n".join(head_lines)
+
     return """\
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} — 唐詩三百首</title>
-<link rel="stylesheet" href="../assets/style.css">
+{head_html}
 </head>
 <body class="poem-page">
 <div class="page">
@@ -2588,6 +2815,7 @@ def render_poem(poem, bio, prev_poem, next_poem, scene=None, translation=None):
 </body>
 </html>
 """.format(
+        head_html=head_html,
         title=esc(poem["title"]),
         author=esc(poem["author"]),
         form=esc(poem["form"]),
@@ -2596,6 +2824,174 @@ def render_poem(poem, bio, prev_poem, next_poem, scene=None, translation=None):
         translation_html=translation_html,
         bio_html=bio_html,
         nav_items="\n    ".join(nav_items),
+    )
+
+
+AI_CRAWLERS = (
+    "GPTBot",
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "ClaudeBot",
+    "Claude-User",
+    "anthropic-ai",
+    "PerplexityBot",
+    "Perplexity-User",
+    "Google-Extended",
+    "Applebot-Extended",
+    "CCBot",
+    "Bytespider",
+    "Amazonbot",
+    "meta-externalagent",
+    "cohere-ai",
+    "DuckAssistBot",
+    "YouBot",
+)
+
+
+def render_sitemap(poems):
+    urls = [SITE_URL] + [poem_url(poem) for poem in poems]
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for url in urls:
+        lines.append("  <url>")
+        lines.append("    <loc>{}</loc>".format(esc(url)))
+        lines.append("  </url>")
+    lines.append("</urlset>")
+    return "\n".join(lines) + "\n"
+
+
+def render_robots():
+    lines = ["User-agent: *", "Allow: /", ""]
+    for agent in AI_CRAWLERS:
+        lines.extend(["User-agent: " + agent, "Allow: /", ""])
+    lines.append("Sitemap: " + SITE_URL + "sitemap.xml")
+    return "\n".join(lines) + "\n"
+
+
+def render_llms_txt(poems):
+    by_form = {}
+    for poem in poems:
+        by_form.setdefault(str(poem["form"]), []).append(poem)
+    statement = statement_text(poems)
+    lines = [
+        "# 唐詩三百首",
+        "",
+        "> " + statement,
+        "",
+        "## 網站簡介",
+        "",
+        "本站是《唐詩三百首》的免費靜態閱讀網站：{}".format(SITE_URL),
+        "首頁提供按體裁與按作者兩種書目索引，每首詩各有獨立頁面，",
+        "收錄原文、白話譯文、作者簡介與體裁。",
+        "",
+        "## 內容結構",
+        "",
+        "- 首頁（書目）：{}".format(SITE_URL),
+        "- 詩作頁：{}poems/001.html 至 {}poems/{}.html，共 {} 頁。".format(
+            SITE_URL, SITE_URL, len(poems), len(poems)
+        ),
+        "- 網站地圖：{}sitemap.xml".format(SITE_URL),
+        "- 爬蟲規範：{}robots.txt".format(SITE_URL),
+        "",
+        "## 資料來源",
+        "",
+        "- 原文：Project Gutenberg 電子書 #52323（{}），並依中文維基文庫（{}）校改 18 處錯字。".format(
+            GUTENBERG_URL, WIKISOURCE_URL
+        ),
+        "- 白話譯文與作者簡介：由 AI 輔助撰寫，僅供參考。",
+        "",
+        "## 聲明",
+        "",
+        statement,
+        "",
+        "## 詩作一覽（依體裁）",
+        "",
+    ]
+    for form, items in by_form.items():
+        lines.append("### {}（{} 首）".format(form, len(items)))
+        lines.append("")
+        for poem in items:
+            lines.append(
+                "- [{}]({}) — {}".format(poem["title"], poem_url(poem), poem["author"])
+            )
+        lines.append("")
+    return "\n".join(lines).rstrip() + "\n"
+
+
+def render_404():
+    css_href = SITE_PATH + "assets/style.css"
+    return """\
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>找不到頁面｜{site_name}</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="{css_href}">
+</head>
+<body class="poem-page">
+<div class="page">
+  <header class="poem-head">
+    <p class="series">{site_name}</p>
+    <h1>找不到此頁</h1>
+    <p class="meta">此頁不存在，或網址已經更動。</p>
+  </header>
+  <nav class="poem-nav" aria-label="頁面導覽">
+    <a class="nav-index" href="{home}">回首頁</a>
+  </nav>
+</div>
+</body>
+</html>
+""".format(
+        site_name=esc(SITE_NAME),
+        css_href=esc(css_href),
+        home=esc(SITE_URL),
+    )
+
+
+def render_readme(poems):
+    author_count = len({str(poem["author"]) for poem in poems})
+    statement = statement_text(poems)
+    return """\
+# 唐詩三百首
+
+《唐詩三百首》免費線上閱讀網站，收錄 {poem_count} 首詩作與 {author_count} 位作者，每首詩一頁，附原文、白話譯文、作者簡介與體裁。
+
+## 線上網址
+
+{site_url}
+
+## 內容
+
+- 首頁：按體裁與按作者兩種書目索引，並有「關於本站」說明。
+- 詩作頁：每首一頁，含原文、白話譯文、作者簡介與體裁，以及上一首／下一首導覽。
+- 站點檔案：sitemap.xml、robots.txt、llms.txt、404.html。
+
+## 重建
+
+本專案為純靜態網站，所有頁面與站點檔案（index.html、poems/、assets/style.css、sitemap.xml、robots.txt、llms.txt、.nojekyll、404.html、README.md）皆由 build.py 產生，只使用 Python 標準函式庫：
+
+    python build.py
+
+## 資料來源
+
+- 原文：Project Gutenberg 電子書 #52323（{gutenberg}）
+- 校改參考：中文維基文庫（{wikisource}）
+- 白話譯文與作者簡介：由 AI 輔助撰寫，僅供參考
+
+## 聲明
+
+{statement}
+""".format(
+        poem_count=len(poems),
+        author_count=author_count,
+        site_url=SITE_URL,
+        gutenberg=GUTENBERG_URL,
+        wikisource=WIKISOURCE_URL,
+        statement=statement,
     )
 
 
@@ -2632,6 +3028,13 @@ def main():
             translations.get(pid),
         )
         write_text(ROOT / "poems" / (pid + ".html"), content)
+
+    write_text(ROOT / "sitemap.xml", render_sitemap(poems))
+    write_text(ROOT / "robots.txt", render_robots())
+    write_text(ROOT / "llms.txt", render_llms_txt(poems))
+    write_text(ROOT / ".nojekyll", "")
+    write_text(ROOT / "404.html", render_404())
+    write_text(ROOT / "README.md", render_readme(poems))
 
 
 if __name__ == "__main__":

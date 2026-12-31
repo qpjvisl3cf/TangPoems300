@@ -342,6 +342,25 @@ html.js .index-view.is-active { display: block; }
 
 .translation p + p { margin-top: 0.7em; }
 
+.about {
+  margin-top: 36px;
+  padding: 14px 2px 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.85;
+}
+.about h2 {
+  margin: 0 0 6px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--vermilion);
+}
+.about p { margin: 0; }
+.about a { color: var(--ink); border-bottom: 1px solid var(--line); }
+.about a:hover, .about a:focus-visible { color: var(--vermilion); border-bottom-color: var(--vermilion); }
+
 .poem-nav {
   display: flex;
   flex-wrap: wrap;
