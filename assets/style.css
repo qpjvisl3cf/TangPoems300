@@ -394,6 +394,7 @@ html.js .index-view.is-active { display: block; }
 .poem-line {
   margin: 0;
   padding: 0 0.2em;
+  font-family: "Tang Kai", var(--font);
   font-size: 1.4rem;
   line-height: 1.55;
   letter-spacing: 0.1em;

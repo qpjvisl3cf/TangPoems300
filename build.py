@@ -23,6 +23,7 @@ TRANSLATIONS_DIR = ROOT / "data" / "translations"
 NOTES_DIR = ROOT / "data" / "notes"
 NOTES_TWO_COLUMN_MIN = 12
 ENGLISH_DIR = ROOT / "data" / "english"
+FONTS_DIR = ROOT / "assets" / "fonts"
 ENGLISH_STANZA_LINES = 4
 ENGLISH_STANZA_MIN = 24
 ENGLISH_LICENSE_URL = "https://creativecommons.org/licenses/by-nc-sa/3.0/"
@@ -427,6 +428,7 @@ html.js .index-view.is-active { display: block; }
 .poem-line {
   margin: 0;
   padding: 0 0.2em;
+  font-family: "Tang Kai", var(--font);
   font-size: 1.4rem;
   line-height: 1.55;
   letter-spacing: 0.1em;
@@ -700,6 +702,29 @@ def icon_head_lines(assets_href):
         '<link rel="icon" href="{}favicon.ico" sizes="32x32">'.format(assets_href),
         '<link rel="icon" href="{}favicon.svg" type="image/svg+xml">'.format(assets_href),
         '<link rel="apple-touch-icon" href="{}apple-touch-icon.png">'.format(assets_href),
+    ]
+
+
+def check_poem_fonts(poems):
+    """每首詩都要有內嵌字型檔，缺檔就中止，避免頁面悄悄退回系統字型。"""
+    missing = [
+        pid
+        for pid in (safe_id(poem["id"]) for poem in poems)
+        if not (FONTS_DIR / (pid + ".woff2")).is_file()
+    ]
+    if missing:
+        raise FileNotFoundError(
+            "assets/fonts/ 缺少字型檔，請先執行 make_fonts.py：" + "、".join(missing)
+        )
+
+
+def poem_font_head_lines(pid):
+    """詩的內文用的內嵌楷書；每首一檔，只含該首用字。"""
+    return [
+        "<style>",
+        '@font-face {{ font-family: "Tang Kai"; src: url("../assets/fonts/{}.woff2") '
+        'format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }}'.format(pid),
+        "</style>",
     ]
 
 
@@ -3265,6 +3290,7 @@ def render_poem(
     head_lines.append(json_ld_script(breadcrumb))
     head_lines.extend(icon_head_lines("../assets/"))
     head_lines.append('<link rel="stylesheet" href="../assets/style.css">')
+    head_lines.extend(poem_font_head_lines(pid))
     head_html = "\n".join(head_lines)
 
     return """\
@@ -3463,6 +3489,8 @@ def render_readme(poems):
 
     python build.py
 
+詩文內文的字型檔（assets/fonts/，每首一檔）由 make_fonts.py 另外產生；詩文改字後須先重跑它，所需套件與字型下載網址見該檔開頭。
+
 ## 資料來源
 
 - 原文：Project Gutenberg 電子書 #52323（{gutenberg}）
@@ -3473,6 +3501,8 @@ def render_readme(poems):
 ## 聲明
 
 {statement}
+
+詩文內文字型：全字庫正楷體（數位發展部，CNS11643 中文標準交換碼全字庫網站，https://www.cns11643.gov.tw），採 SIL Open Font License 1.1 授權，擷取用字並轉檔；聲明與授權全文見 assets/fonts/OFL.txt。
 """.format(
         poem_count=len(poems),
         author_count=author_count,
@@ -3489,6 +3519,7 @@ def main():
         data = json.load(handle)
 
     poems = data["poems"]
+    check_poem_fonts(poems)
     with AUTHORS_FILE.open("r", encoding="utf-8") as handle:
         authors_data = json.load(handle)
     bios = {str(a["name"]): str(a["bio"]) for a in authors_data["authors"]}
